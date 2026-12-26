@@ -35,7 +35,7 @@ if($('#query')){
  s.hidden=!norm(s.textContent).includes(norm($('#query').value))||['topic','region'].some(k=>$('#'+k).value&&$('#'+k).value!==s.dataset[k])||($('#saved').checked&&!data.saved.includes(s.querySelector('a').dataset.url))
  if(!s.hidden)n++
  }
- $('#count').textContent=n+' resultados'
+ $('#count').textContent=n===1?'1 resultado':n+' resultados'
  }
  const hash=()=>{$('#saved').checked=location.hash==='#guardados';filter()}
  addEventListener('hashchange',hash);hash();document.oninput=filter
@@ -55,4 +55,34 @@ if($('#sudoku')){
  $('#check').onclick=()=>{
  const valid=arr=>arr.map(i=>cells[i].value).sort().join('')==='1234'
  $('output').textContent=[0,1,2,3].every(i=>{let j=8*Math.floor(i/2)+2*(i%2);return valid([0,1,2,3].map(x=>4*i+x))&&valid([0,1,2,3].map(x=>4*x+i))&&valid([j,j+1,j+4,j+5])})?'¡Resuelto!':'Revisa las casillas'}
+}
+if($('#sudoku')){
+ const puzzles=[
+ ['KIEV',[['TOKIO','Capital de Japón'],['RIGA','Capital de Letonia'],['BERNA','Ciudad federal suiza'],['VIENA','Capital de Austria']]],
+ ['AGUA',[['SAL','Se disuelve en el mar'],['GOTA','Pequeña porción de líquido'],['NUBE','Conjunto visible de gotas suspendidas'],['LAGO','Masa de agua rodeada de tierra']]],
+ ['LUNA',[['SOL','Estrella más cercana a la Tierra'],['LUZ','La refleja nuestro satélite'],['NOCHE','Periodo entre el ocaso y el alba'],['MAREA','Cambio del nivel del mar ligado a la gravedad lunar']]],
+ ['EURO',[['BCE','Siglas del banco central de la zona euro'],['SUMA','Resultado de una adición'],['AHORRO','Ingreso que no se consume'],['ORO','Metal de símbolo Au']]]
+ ]
+ const [word,rows]=puzzles[Number($('#sudoku').dataset.day.slice(8,10))%4]
+ const game=document.createElement('section')
+ $('main').append(game)
+ game.innerHTML='<h2>Crucigrama breve</h2><p>Resuelve las horizontales y descubre la palabra vertical en la columna destacada. Sin tildes.</p>'
+ const cells=[]
+ rows.forEach(([answer,hint],i)=>{
+ const title=document.createElement('p');title.textContent=(i+1)+'. '+hint;game.append(title)
+ const row=document.createElement('div');game.append(row)
+ const pos=answer.indexOf(word[i])
+ row.style.paddingLeft=(2-pos)*30+'px'
+ for(const [j,l] of [...answer].entries()){
+ const input=document.createElement('input')
+ input.maxLength=1;input.autocomplete='off';input.setAttribute('aria-label',hint+' letra '+(j+1))
+ input.style.cssText='width:30px;text-transform:uppercase;text-align:center;padding:5px 0;margin:0;'+(j===pos?'border:2px solid var(--red)':'')
+ input.oninput=()=>{if(input.value)input.nextElementSibling?.focus()}
+ row.append(input);cells.push([input,l])
+ }
+ })
+ const btn=document.createElement('button'),msg=document.createElement('output')
+ btn.textContent='Comprobar crucigrama'
+ btn.onclick=()=>{const n=cells.filter(([c,l])=>c.value.toUpperCase()===l).length;msg.textContent=n===cells.length?'¡Resuelto! '+word:n+' de '+cells.length+' letras correctas'}
+ game.append(btn,msg)
 }
