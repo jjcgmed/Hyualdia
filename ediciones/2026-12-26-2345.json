@@ -1,0 +1,260 @@
+{
+  "fecha": "2026-12-26",
+  "hora": "23:45",
+  "articulos": [
+    {
+      "id": "kiev",
+      "tema": "Internacional",
+      "zona": "Europa",
+      "titulo": "Rusia vuelve a atacar Kiev al terminar la tregua de Navidad",
+      "bajada": "El ataque dejó al menos un muerto y cortó el suministro de agua en parte de la capital ucraniana. Quedan dos pausas pactadas para las fiestas.",
+      "cuerpo": {
+        "La madrugada del sábado": "La primera tregua duró 48 horas sobre el papel. Terminó el viernes a las 21.01 GMT. A las 00.11 del sábado en Kiev, las 22.11 GMT, el alcalde Vitali Klichkó comunicó explosiones. Había transcurrido poco más de una hora. Los servicios de emergencia ucranianos informaron de una muerte y trece hospitalizaciones en la capital.",
+        "A fondo · Una ciudad, varias redes": "El Dniéper divide Kiev en dos. Según el alcalde, el corte de agua alcanzó la orilla izquierda y parte de la derecha. Un vecino puede perder el suministro aunque su edificio esté intacto. Para que el agua llegue a los pisos altos hacen falta presión, bombas y electricidad. La avería de una instalación puede afectar a barrios alejados del punto de impacto.",
+        "Dos relatos y una pregunta abierta": "Defensa rusa afirma que alcanzó una central que genera calor y electricidad y que abastecía a las fuerzas ucranianas. Esa última afirmación procede del atacante. La descripción municipal de los cortes documenta su alcance civil. Ninguna de las dos versiones permite reconstruir por sí sola la secuencia técnica que dejó sin agua a los vecinos.",
+        "Qué permite concluir el reloj": "Las tres pausas se pactaron con mediación estadounidense. La hora del aviso sitúa esta oleada después del vencimiento. Para determinar si se vulneró el acuerdo durante las 48 horas habría que examinar por separado los incidentes de ese intervalo y las condiciones pactadas. El momento en que un alcalde publica una alerta tampoco equivale al instante de lanzamiento.",
+        "Lo que viene": "Las siguientes ventanas están previstas del 31 de diciembre al 2 de enero y del 6 al 8 de enero. Si se respetan, los equipos de reparación podrían trabajar con menos riesgo. Si los ataques se concentran antes y después, el margen para recuperar servicios se estrechará. Para valorar el resultado convendrá mirar cuántos hogares recuperan el agua y durante cuánto tiempo la conservan, además del recuento de ataques."
+      },
+      "fuentes": [
+        [
+          "Associated Press",
+          "2026-12-26",
+          "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+        ],
+        [
+          "EFE",
+          "2026-12-26",
+          "https://efe.com/mundo/2026-12-26/rusia-ucrania-tregua-ataque-kiev/"
+        ]
+      ]
+    },
+    {
+      "id": "banglades",
+      "tema": "Internacional",
+      "zona": "Asia",
+      "titulo": "Bangladés refuerza la frontera ante el anunciado regreso de Hasina",
+      "bajada": "El partido de la ex primera ministra dice que intentará volver desde la India el lunes 28.",
+      "cuerpo": {
+        "Por qué ahora": "Sheikh Hasina salió del poder tras las protestas estudiantiles de 2024. Durante su exilio fue condenada a muerte por crímenes contra la humanidad relacionados con la represión. Su partido, la Liga Awami, anuncia ahora un regreso por tierra.",
+        "La frontera": "Según AP, las autoridades han alertado a las fuerzas de seguridad en 32 distritos. Las nuevas movilizaciones elevan el riesgo de enfrentamientos incluso antes de que haya un cruce.",
+        "Qué falta por saber": "El anuncio político deja abiertas dos cuestiones prácticas. ¿Qué documentación presentaría Hasina y cómo actuarían las autoridades ante la condena? La fecha procede de su entorno y el viaje sigue sin confirmarse."
+      },
+      "fuentes": [
+        [
+          "AP",
+          "2026-12-26",
+          "https://apnews.com/article/5cd12d293e8804191896e0fa318c16e8"
+        ],
+        [
+          "PTI · extracto",
+          "2026-12-26",
+          "https://www.thesamaja.com/en/accident/bangladesh-witnesses-fresh-unrest-after-hasinas-party-announces-december-28-return"
+        ]
+      ]
+    },
+    {
+      "id": "chad",
+      "tema": "Internacional",
+      "zona": "África",
+      "titulo": "El Ejército de Chad comunica la muerte de 56 soldados junto al lago Chad",
+      "bajada": "El mando militar atribuye a Boko Haram el ataque contra una patrulla y cifra en 145 los heridos.",
+      "cuerpo": {
+        "Lo que apenas se está contando": "El ataque ocurrió el jueves 24 en la región del lago Chad. El portavoz militar dio el balance el viernes por la noche en televisión. Este sábado lo difundieron agencias internacionales.",
+        "Un balance con un solo origen": "AP y WAM recogen la versión militar. La coincidencia de las cifras refleja ese origen común. Sigue pendiente una comprobación independiente de las bajas.",
+        "Qué vigilar": "Para las comunidades ribereñas importa saber si habrá restricciones de movimiento y si se mantendrá el acceso a mercados y servicios. Las cifras militares no permiten deducir aún el alcance del impacto civil."
+      },
+      "fuentes": [
+        [
+          "AP",
+          "2026-12-26",
+          "https://apnews.com/article/7d6c29d23b1cfffc204b7e7ec250dc31"
+        ],
+        [
+          "WAM · extracto",
+          "2026-12-26",
+          "https://www.wam.ae/en/article/17leo8z-boko-haram-attack-kills-chadian-soldiers"
+        ]
+      ]
+    },
+    {
+      "id": "groenlandia",
+      "tema": "Internacional",
+      "zona": "Ártico",
+      "titulo": "Dinamarca y Groenlandia acuerdan crear una unidad de vigilancia local",
+      "bajada": "Los futuros rangers se integrarán en las Fuerzas Armadas danesas y aportarán conocimiento del terreno.",
+      "cuerpo": {
+        "El acuerdo": "El Ministerio de Defensa danés anunció este sábado la decisión conjunta con el Gobierno groenlandés. Las autoridades destacan la dificultad de mantener presencia en zonas remotas con muy poca población y condiciones climáticas duras.",
+        "Del anuncio al despliegue": "Detectar un incidente y poder acudir a tiempo son tareas distintas. El valor práctico del proyecto dependerá de las comunicaciones, el transporte y la coordinación con los equipos existentes. El comunicado acredita la decisión. Queda por ver su cobertura efectiva."
+      },
+      "fuentes": [
+        [
+          "Defensa de Dinamarca",
+          "2026-12-26",
+          "https://www.fmn.dk/da/nyheder/2026/der-oprettes-i-samarbejde-med-naalakkersuisut-en-ny-rangers-enhed-i-gronland/"
+        ],
+        [
+          "EFE · resumen del anuncio",
+          "2026-12-26",
+          "https://efe.com/mundo/2026-12-26/dinamarca-crea-nueva-unidad-fuerzas-armadas-groenlandia/"
+        ]
+      ]
+    },
+    {
+      "id": "taiz",
+      "tema": "Internacional",
+      "zona": "Asia",
+      "titulo": "El Ejército yemení denuncia un ataque contra una escuela que acogía a desplazados",
+      "bajada": "El portavoz militar del Gobierno atribuye el ataque en Taiz a los hutíes y comunica siete civiles muertos y sesenta heridos.",
+      "cuerpo": {
+        "En desarrollo": "Anadolu y Reuters recogen el relato del mismo bando. El portavoz sitúa la escuela en el complejo de Saynah. La autoría y el balance siguen pendientes de corroboración independiente.",
+        "Una discrepancia de fecha": "EFE sitúa el ataque el viernes y el despacho de Reuters consultado lo sitúa el sábado. Ambas informaciones circularon el 26. Mantendremos abierta la cronología hasta disponer de registros locales más precisos.",
+        "Por qué importa": "Cuando un colegio sirve de refugio, un ataque puede obligar a desplazarse de nuevo a familias que ya habían perdido su vivienda. Falta saber qué alternativas de alojamiento quedan disponibles."
+      },
+      "fuentes": [
+        [
+          "Anadolu",
+          "2026-12-26",
+          "https://www.aa.com.tr/en/middle-east/7-civilians-killed-60-injured-in-houthi-attack-on-school-in-yemen-s-taiz-army/4171823"
+        ],
+        [
+          "Reuters · extracto",
+          "2026-12-26",
+          "https://www.internazionale.it/ultime-notizie-reuters/2026/12/26/seven-killed-in-strike-on-school-in-yemen-s-taiz-medical-sources-say"
+        ],
+        [
+          "EFE · índice del día",
+          "2026-12-26",
+          "https://efe.com/mundo/?os=vbKn42TQHo"
+        ]
+      ]
+    },
+    {
+      "id": "cnmv",
+      "tema": "Economía y dinero",
+      "zona": "España",
+      "titulo": "La CNMV corrige cómo se presenta el resultado de las cotizadas",
+      "bajada": "El BOE rectifica los modelos de información semestral que utilizan los emisores en mercados regulados.",
+      "cuerpo": {
+        "Dos casillas que conviene distinguir": "La corrección publicada el 26 de diciembre afecta a tres anexos de la circular del 25 de noviembre. En varias tablas se sustituye la referencia al resultado del ejercicio atribuido a la dominante por el resultado total atribuido a esa misma sociedad.",
+        "Qué cambia para el lector": "Una empresa puede registrar variaciones directamente en su patrimonio que no pasan por la cuenta de pérdidas y ganancias. El resultado total incorpora también ese otro componente. Al comparar dos semestres conviene comprobar qué fila se está leyendo.",
+        "El límite de la noticia": "El documento corrige formularios. A partir de él no se puede afirmar que una compañía haya cambiado sus beneficios."
+      },
+      "fuentes": [
+        [
+          "BOE · disposición 27237",
+          "2026-12-26",
+          "https://www.boe.es/boe/dias/2026/12/26/pdfs/BOE-A-2026-27237.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "onu",
+      "tema": "España",
+      "zona": "España",
+      "titulo": "España cede oficinas sin alquiler a la escuela de personal de Naciones Unidas",
+      "bajada": "El acuerdo publicado hoy regula la presencia en Madrid de la institución que forma al personal de la ONU.",
+      "cuerpo": {
+        "Qué incluye": "Exteriores pone a disposición de la escuela locales de la tercera planta del número 182 del paseo de la Castellana, con infraestructura tecnológica y equipamiento para uso oficial. La cesión es gratuita para la institución.",
+        "Firma y publicación": "El acuerdo se firmó el 17 de diciembre y entró en vigor con la firma. El BOE lo publica nueve días después. Su duración queda vinculada al acuerdo de sede y se contempla un preaviso de al menos seis meses para terminarlo.",
+        "Qué desconocemos": "El valor del espacio cedido y el coste de oportunidad para la Administración son preguntas distintas del alquiler que paga el ocupante. La gratuidad por sí sola no cuantifica la aportación pública."
+      },
+      "fuentes": [
+        [
+          "BOE · disposición 27235",
+          "2026-12-26",
+          "https://www.boe.es/boe/dias/2026/12/26/pdfs/BOE-A-2026-27235.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "reservas",
+      "tema": "Economía y dinero",
+      "zona": "España",
+      "titulo": "Las reservas de fin de año crecen un 13 % en TheFork",
+      "bajada": "La plataforma registra un 15 % más de comensales para Nochevieja y Año Nuevo en conjunto.",
+      "cuerpo": {
+        "La cifra del día": "Los datos facilitados a EFE Agro comparan las reservas con las mismas fiestas del año anterior. Si miramos solo la noche del 31, el aumento es del 9 % en mesas y del 11 % en personas.",
+        "Qué mide la muestra": "Una reserva puede reunir a una pareja o a una familia entera. Si el número de comensales crece más deprisa, el tamaño medio del grupo también aumenta. Faltan las cancelaciones, el gasto por persona y los restaurantes que operan fuera de la plataforma. Extrapolar esas tasas a la facturación de todo el sector sería prematuro."
+      },
+      "fuentes": [
+        [
+          "EFE Agro · extracto en Diario de Santiago",
+          "2026-12-26",
+          "https://www.diariodesantiago.es/espana/la-restauracion-aumenta-un-13-sus-reservas-para-nochevieja-y-ano-nuevo-y-el-ocio-nocturno-espera-llenar-sus-locales/"
+        ]
+      ],
+      "grafico": [
+        [
+          "Reservas · ambas fechas",
+          13
+        ],
+        [
+          "Comensales · ambas fechas",
+          15
+        ],
+        [
+          "Reservas · 31 de diciembre",
+          9
+        ],
+        [
+          "Comensales · 31 de diciembre",
+          11
+        ]
+      ]
+    },
+    {
+      "id": "alicante",
+      "tema": "Naturaleza y planeta",
+      "zona": "Comunitat Valenciana",
+      "titulo": "Alicante iguala la máxima de Navidad de 1997",
+      "bajada": "El observatorio alcanzó 24,6 °C el viernes 25. La serie de la estación abarca siglo y medio.",
+      "cuerpo": {
+        "Bajo la lupa · ¿Récord nuevo?": "El registro empata con el de 1997 según los datos de Aemet difundidos por Europa Press. Pego y Sagunt llegaron a 25,6 °C. Que otras estaciones superaran a Alicante ese día es compatible con el récord local.",
+        "La pregunta del día": "¿Cómo puede una tarde excepcional coincidir con una media regional menos llamativa? La máxima recoge el pico de una estación. La media regional combina lugares y temperaturas de distintos momentos del día. Para estudiar una tendencia climática hacen falta series de muchos años medidas de forma comparable."
+      },
+      "fuentes": [
+        [
+          "Europa Press · Aemet",
+          "2026-12-25",
+          "https://www.europapress.es/comunitat-valenciana/noticia-alicante-iguala-dia-navidad-mas-calido-siglo-medio-246-grados-20261225190013.html"
+        ],
+        [
+          "EFE · previsión anterior",
+          "2026-12-23",
+          "https://efe.com/comunidad-valenciana/2026-12-23/la-temperatura-media-el-dia-de-navidad-sera-de-las-mas-calidas-desde-que-hay-registros/"
+        ]
+      ]
+    }
+  ],
+  "quiz": [
+    [
+      "¿Cuántas treguas se pactaron en Ucrania?",
+      [
+        "Dos",
+        "Tres",
+        "Cuatro"
+      ],
+      1,
+      "Una en Navidad y otras dos entre finales de diciembre y enero."
+    ],
+    [
+      "¿Qué representa el 13 % de TheFork?",
+      [
+        "Más reservas",
+        "Más ingresos",
+        "Más restaurantes"
+      ],
+      0,
+      "Compara las reservas de ambas jornadas con las de 2025."
+    ],
+    [
+      "¿Qué ocurrió en Alicante?",
+      [
+        "Superó la marca",
+        "Igualó la de 1997"
+      ],
+      1,
+      "La máxima local volvió a alcanzar los 24,6 °C."
+    ]
+  ]
+}
