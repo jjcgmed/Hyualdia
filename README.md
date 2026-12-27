@@ -15,3 +15,7 @@ Busca novedades de Alcoy, l’Alcoià y el Comtat y del resto de la Comunitat Va
 Usa `tema: "Chumo"` para mineral de hierro, chatarra, acero y deporte español o internacional con vínculo directo con España. En mercado identifica si el dato es futuro o contado, plaza, hora, moneda y unidad. En deporte distingue calendarios de resultados confirmados. Ambas secciones incorporan automáticamente las piezas de las ediciones.
 
 Cuando haya cambios comprobados, añade al JSON de la edición un campo opcional `conflictos`. Cada fila contiene `[id, tipo, región, título, actores, longitud, latitud, lugar, fechaDelHecho, explicación, URL]`. Los tipos son `Bélico`, `Diplomático` y `Económico`. Reutiliza el ID para actualizar una ficha y usa `""` como fecha para una ficha de contexto. Usa coordenadas aproximadas de la localidad o región publicada y aclara las atribuciones dudosas. No publiques posiciones operativas. La portada del mapa combina las fichas iniciales de `secciones.json` con las novedades comprobadas de cada edición.
+
+## PitipAI
+
+Usa `tema: "PitipAI"` para novedades relevantes sobre Anthropic y Claude, OpenAI y ChatGPT, Google Gemini y otros modelos, herramientas y aplicaciones de IA. Prioriza lanzamientos, cambios de disponibilidad y estudios con implicaciones prácticas. Indica qué cambia, para quién está disponible y si se trata de un anuncio, un despliegue gradual o un resultado publicado. Enlaza la fuente original y atribuye las métricas de los proveedores. Las piezas se incorporan automáticamente a la sección.

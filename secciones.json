@@ -61,6 +61,40 @@
           "ACB"
         ]
       ]
+    },
+    "pitipai": {
+      "name": "PitipAI",
+      "description": "Novedades de Anthropic, OpenAI, Gemini y el resto de la IA. Qué cambia, quién puede usarlo y para qué sirve.",
+      "items": [
+        [
+          "Anthropic · 21 dic 2026",
+          "Claude estrena Opus 5.6 y Sonnet 5.6",
+          "Anthropic destaca mejoras de Opus para leer gráficos, trabajar con documentos densos y crear visualizaciones. Sonnet 5.6 pasa a ser el modelo por defecto del plan gratuito en claude.ai. La compañía mantiene el precio por token respecto a las versiones 5.5 correspondientes.",
+          "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "Anthropic"
+        ],
+        [
+          "OpenAI · 18 dic 2026",
+          "ChatGPT Voice puede escuchar, hablar y procesar vídeo en directo",
+          "GPT‑Live‑1.2 admite vídeo de cámara o pantalla compartida durante una conversación. OpenAI lo anunció para Plus, Pro, Business y Enterprise en iOS y Android. Puede servir para seguir instrucciones sobre lo que tienes delante o traducir texto visible mientras hablas.",
+          "https://openai.com/index/introducing-gpt-live-1-2/",
+          "OpenAI"
+        ],
+        [
+          "Google · Diciembre de 2026",
+          "Gemini Helium se orienta a tareas repetitivas de gran volumen",
+          "Google anuncia un despliegue en la API de Gemini, AI Studio y otras aplicaciones. En la API ofrece una ventana de contexto de un millón de tokens. Google comunica mejoras de velocidad y coste sobre Gemini Hydrogen en sus pruebas. Los resultados pueden variar según el volumen de salida y la tarea.",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "Google"
+        ],
+        [
+          "Meta · 18 dic 2026",
+          "Muse Glimmer 1.5 se puede ejecutar en local",
+          "Meta publica los pesos de un modelo multimodal de 30.000 millones de parámetros y dos versiones comprimidas. La ejecución local permite usarlo sin conexión una vez instalado. La memoria necesaria depende de la variante y del tamaño del contexto.",
+          "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "Meta"
+        ]
+      ]
     }
   },
   "conflictos": [
