@@ -1,0 +1,115 @@
+{
+  "fecha": "2026-12-27",
+  "hora": "20:00",
+  "articulos": [
+    {
+      "id": "israel-intensifica-ataques-libano",
+      "tema": "Internacional",
+      "zona": "Oriente Próximo",
+      "titulo": "Israel intensifica los ataques en Líbano tras matar al jefe militar de Hizbulá",
+      "bajada": "Más de 17 bombardeos alcanzaron el este del país, según testigos y fuentes de seguridad. Dos miembros de Defensa Civil resultaron heridos cuando acudían a un rescate.",
+      "cuerpo": {
+        "La oleada del domingo": "Israel lanzó una serie de ataques sobre el valle de la Becá. Dos fuentes de seguridad y testigos contabilizaron más de 17 bombardeos en las alturas de Shaara, cerca de Nabi Chit. El Ejército israelí dijo que sus objetivos incluían un almacén de armas y componentes de una instalación que, según su versión, había servido para fabricar misiles de Hizbulá.",
+        "Una advertencia y un segundo impacto": "Antes de atacar Nabi Chit, el Ejército israelí ordenó evacuar un edificio y los inmuebles próximos en un radio de 300 metros. La Defensa Civil libanesa informó de que dos de sus miembros fueron heridos cuando se dirigían a auxiliar a una mujer cerca de un punto golpeado previamente. Esta secuencia vuelve a mostrar el riesgo que afrontan los equipos de rescate después del primer impacto.",
+        "El mando muerto el sábado": "Hizbulá confirmó este domingo que Mohammed Ali Sharf, conocido como Bilal Abu Issa, murió en el ataque israelí del sábado al sur de Beirut. El grupo lo identificó como su jefe militar desde 2025. Israel lo responsabilizaba de dirigir la reconstrucción de capacidades militares; esa atribución procede del atacante.",
+        "Bajo la lupa · Qué cambia": "La muerte de un jefe militar y la amplitud de la oleada en la Becá elevan el nivel de la confrontación, pero no permiten concluir que haya comenzado una guerra abierta. El alto el fuego acordado en junio redujo los combates sin detener los ataques israelíes. El presidente libanés, Joseph Aoun, calificó los golpes del fin de semana de escalada peligrosa y vulneración de la soberanía de su país.",
+        "Qué vigilar": "Las señales inmediatas serán la respuesta de Hizbulá, la continuidad de los ataques fuera del sur de Líbano y cualquier movimiento diplomático de los mediadores. También importa separar los daños confirmados de las afirmaciones de cada bando sobre la función militar de los edificios atacados."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2026-12-27",
+          "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/"
+        ],
+        [
+          "L’Orient Today",
+          "2026-12-27",
+          "https://today.lorientlejour.com/article/1558930/aoun-condemns-dangerous-escalation-after-israeli-strikes-in-lebanon.html"
+        ],
+        [
+          "Associated Press",
+          "2026-12-27",
+          "https://apnews.com/article/6258d868814cc80d84033723ce013083"
+        ]
+      ]
+    },
+    {
+      "id": "queensland-04u-se-acerca-costa",
+      "tema": "Naturaleza y planeta",
+      "zona": "Oceanía",
+      "titulo": "La baja tropical 04U se acerca a Queensland con el agua como principal amenaza",
+      "bajada": "El sistema aún no era ciclón al anochecer local, pero podía alcanzar categoría uno antes de tocar tierra el lunes. La alerta cubre de Cape Melville a Cape Tribulation.",
+      "cuerpo": {
+        "El parte más reciente": "La Oficina de Meteorología australiana situó el centro de 04U a unos 155 kilómetros al nordeste de Cooktown a las 22.00 del domingo, hora local. Seguía clasificado como baja tropical, con vientos sostenidos de 65 kilómetros por hora y rachas de 95, y avanzaba hacia el sur a 11 kilómetros por hora.",
+        "Un riesgo aunque no reciba nombre": "El sistema puede alcanzar intensidad de ciclón tropical antes de cruzar la costa el lunes por la mañana. La categoría no determina por sí sola el daño: el organismo meteorológico señala la lluvia intensa como la amenaza principal. Algunas áreas podrían acumular entre 200 y 300 milímetros o más hasta el martes, con inundaciones repentinas y fluviales.",
+        "La franja en alerta": "El aviso se extiende desde Cape Melville hasta Cape Tribulation e incluye Cooktown y Wujal Wujal. Se prevén rachas dañinas de hasta 100 kilómetros por hora en parte de la costa y oleaje capaz de inundar zonas bajas. El Gobierno de Queensland ha adelantado efectivos de policía, bomberos y emergencias.",
+        "Seguimiento de la mañana": "La previsión se ha moderado respecto a los escenarios más intensos publicados al inicio del día: a última hora el sistema seguía desarrollándose lentamente. Esto no equivale a una cancelación del riesgo. El punto exacto de entrada decidirá qué comunidades reciben los mayores acumulados de lluvia.",
+        "Qué hacer con una previsión cambiante": "La información útil no es solo si el sistema obtiene nombre, sino el área de aviso y la evolución de lluvia, viento y mareas. Los residentes deben consultar los partes oficiales porque la trayectoria y la intensidad pueden cambiar en pocas horas."
+      },
+      "fuentes": [
+        [
+          "Bureau of Meteorology de Australia",
+          "2026-12-27",
+          "https://www.bom.gov.au/video/severe-weather-update-tropical-cyclone-still-possible-for-qld"
+        ],
+        [
+          "ABC News Australia",
+          "2026-12-27",
+          "https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"
+        ],
+        [
+          "The Guardian",
+          "2026-12-27",
+          "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger"
+        ]
+      ]
+    }
+  ],
+  "conflictos": [
+    [
+      "libano-bekaa-2026",
+      "Bélico",
+      "Oriente Próximo",
+      "Israel amplía los ataques sobre el valle de la Becá",
+      "Israel; Hizbulá; Líbano",
+      36.09,
+      33.87,
+      "Nabi Chit y alturas de Shaara, valle de la Becá, Líbano",
+      "2026-12-27",
+      "Israel lanzó una oleada de ataques sobre el este de Líbano tras matar el día anterior al jefe militar de Hizbulá. Dos miembros de Defensa Civil fueron heridos cuando acudían a un rescate. Israel afirma que golpeó infraestructura militar; Líbano denuncia una escalada y una vulneración de su soberanía.",
+      "https://www.reuters.com/world/middle-east/israeli-airstrikes-hit-lebanons-eastern-bekaa-valley-security-sources-say-2026-12-27/"
+    ]
+  ],
+  "quiz": [
+    [
+      "¿Qué seguía siendo 04U en el último parte citado?",
+      [
+        "Un ciclón de categoría tres",
+        "Una baja tropical",
+        "Una tormenta ya disipada"
+      ],
+      1,
+      "Aún era una baja tropical, aunque podía alcanzar intensidad de ciclón antes de tocar tierra."
+    ],
+    [
+      "¿Qué dato sobre los objetivos atacados en la Becá procede de Israel?",
+      [
+        "Que incluían un almacén de armas y componentes para misiles",
+        "Que los ataques terminaron el conflicto",
+        "Que no hubo evacuaciones"
+      ],
+      0,
+      "La función militar de las instalaciones es una afirmación del Ejército israelí y se presenta como tal."
+    ],
+    [
+      "¿Por qué puede ser peligroso 04U aunque no llegue a recibir nombre?",
+      [
+        "Porque la lluvia intensa puede causar inundaciones",
+        "Porque los nombres reducen la velocidad del viento",
+        "Porque solo los ciclones con nombre generan oleaje"
+      ],
+      0,
+      "La lluvia y las inundaciones dependen del sistema y su trayectoria, no de que alcance formalmente la categoría de ciclón."
+    ]
+  ]
+}
