@@ -1,0 +1,276 @@
+{
+  "corte": "2026-12-27",
+  "secciones": {
+    "marilauri": {
+      "name": "Marilauri",
+      "description": "Noticias y agenda de Alcoy, l’Alcoià, el Comtat y la Comunitat Valenciana.",
+      "items": [
+        [
+          "Alcoy · 23 dic 2026",
+          "Nueve autobuses nuevos para la red urbana",
+          "La incorporación completa la renovación de las doce unidades del servicio. Más de la mitad son eléctricas o híbridas. El Ayuntamiento prevé que roten por las líneas y que haya un vehículo de reserva.",
+          "https://www.alcoi.org/es/portal/elementos/jsp/noticias.jsp",
+          "Ayuntamiento de Alcoy"
+        ],
+        [
+          "Alcoy · Agenda del 27 dic 2026",
+          "El Tirisiti programa ocho funciones el domingo",
+          "El teatro de títeres tiene tres sesiones de mañana y cinco de tarde. Consulta el horario municipal y la disponibilidad antes de desplazarte.",
+          "https://www.alcoi.org/es/areas/cultura/betlemdetirisiti/noticias/noticia_0002.html",
+          "Ayuntamiento de Alcoy"
+        ],
+        [
+          "El Comtat · Agenda del 27 dic 2026",
+          "Concierto y villancicos en Cocentaina",
+          "La programación recoge al Ateneu Musical a las 12:00 en El Teular y Cantem al Jesuset a las 18:00 en la iglesia del Salvador.",
+          "https://www.diania.tv/es/agenda/navidad-contesta-cocentaina-2026-2027/",
+          "Diània"
+        ],
+        [
+          "L’Alcoià · Agenda del 27 dic 2026",
+          "Ibi abre la carpa de Reyes en la plaza",
+          "El programa recoge la carpa de los Reyes Magos de 11:00 a 14:00 en la plaza Reyes Magos. La cabalgata está anunciada para el 5 de enero.",
+          "https://www.diania.tv/es/agenda/reyes-magos-ibi-2026-2027/",
+          "Diània"
+        ],
+        [
+          "Comunitat Valenciana · 26 dic 2026",
+          "La Comunitat concentra el 31 % de las exportaciones españolas de fruta",
+          "El valor exportado alcanzó 3.197,8 millones de euros entre enero y octubre, según los datos difundidos por Agricultura.",
+          "https://cadenaser.com/comunitat-valenciana/2026/12/26/la-comunitat-valenciana-lidera-las-exportaciones-de-fruta-en-espana-con-el-31-del-total-radio-valencia/",
+          "Cadena SER"
+        ]
+      ]
+    },
+    "chumo": {
+      "name": "Chumo",
+      "description": "Mineral de hierro, chatarra y acero. Deporte español y citas internacionales con participación española.",
+      "items": [
+        [
+          "Hierro · 25 dic 2026",
+          "El futuro de mineral de hierro en Dalian cede a 619 yuanes por tonelada",
+          "El contrato más negociado caía un 0,56 % a las 01:47 UTC, según Reuters. Es una lectura intradía de un futuro chino. La consultora Mysteel observó una caída semanal del 0,6 % en la producción diaria de arrabio de su muestra, con parte de las plantas en mantenimiento. Para valorar el efecto en España conviene seguir también la chatarra, la electricidad y el precio del acero acabado.",
+          "https://www.brecorder.com/news/amp/40455292",
+          "Reuters en Business Recorder"
+        ],
+        [
+          "Baloncesto · Agenda del 27 dic 2026",
+          "Barça–Real Madrid encabeza la jornada de la Liga Endesa",
+          "La ACB programó el clásico a las 21:00 y el Girona–Valencia Basket a las 19:00, en hora peninsular. Ambos partidos corresponden a la jornada 14.",
+          "https://acb.com/es/copa-del-rey/noticias/calendario-liga-endesa-2026-27-todas-las-fechas-y-horarios-145767",
+          "ACB"
+        ]
+      ]
+    }
+  },
+  "conflictos": [
+    [
+      "ucrania",
+      "Bélico",
+      "Europa",
+      "Invasión rusa de Ucrania",
+      "Rusia contra Ucrania",
+      30.52,
+      50.45,
+      "Kiev",
+      "2026-12-26",
+      "Tras la pausa navideña, un ataque afectó a Kiev y dejó zonas sin agua. La edición del 26 recoge el balance inicial y la cronología.",
+      "https://jjcgmed.github.io/Hyualdia/2026-12-26-2345-kiev.html"
+    ],
+    [
+      "polonia",
+      "Diplomático",
+      "Europa",
+      "Incursión en Polonia",
+      "Polonia y Rusia",
+      23.9,
+      50.7,
+      "Sureste de Polonia",
+      "2026-12-26",
+      "Varsovia informó de la caída de un dron de probable origen ruso cerca de la frontera ucraniana. No hubo heridos. Su trayectoria pudo verse alterada y no está acreditado un ataque deliberado a Polonia.",
+      "https://www.polskieradio.pl/395/7784/Artykul/3767562%2Cupdate-no-injuries-reported-after-russian-drone-crashes-in-southeastern-poland"
+    ],
+    [
+      "gaza",
+      "Bélico",
+      "Oriente Próximo",
+      "Guerra en Gaza",
+      "Israel contra Hamás y otros grupos armados palestinos",
+      34.4,
+      31.5,
+      "Franja de Gaza",
+      "2026-12-26",
+      "La Defensa Civil palestina comunicó nueve muertes por ataques israelíes. El Ejército israelí dijo que atacó a militantes. Los balances de las fuentes consultadas difieren.",
+      "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/"
+    ],
+    [
+      "sudan",
+      "Bélico",
+      "África",
+      "Guerra en Sudán",
+      "Fuerzas Armadas sudanesas contra Fuerzas de Apoyo Rápido",
+      35.4,
+      12.8,
+      "Frontera sudanesa con Etiopía",
+      "2026-12-25",
+      "Hubo combates cerca de la frontera. El Ejército sudanés situó el origen del ataque en territorio etíope. Etiopía negó apoyar a las fuerzas paramilitares.",
+      "https://www.reuters.com/world/africa/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-its-territory-2026-12-26/"
+    ],
+    [
+      "chad",
+      "Bélico",
+      "África",
+      "Insurgencia en el lago Chad",
+      "Ejército de Chad contra Boko Haram",
+      14.3,
+      13.2,
+      "Región del lago Chad",
+      "2026-12-24",
+      "El Ejército chadiano atribuyó a Boko Haram un ataque cerca de la frontera con Níger y comunicó 56 soldados muertos. El balance se atribuye al mando militar.",
+      "https://www.reuters.com/world/africa/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says-2026-12-26/"
+    ],
+    [
+      "yemen",
+      "Bélico",
+      "Oriente Próximo",
+      "Guerra en Yemen",
+      "Hutíes contra fuerzas del Gobierno yemení",
+      44,
+      13.6,
+      "Taiz",
+      "2026-12-26",
+      "Fuentes sanitarias consultadas por Reuters informaron de siete muertos en una escuela que acogía a desplazados. La cronología difiere entre despachos y la atribución requiere contraste.",
+      "https://timesofindia.indiatimes.com/world/middle-east/seven-killed-scores-injured-in-strike-on-yemen-school-as-clashes-between-houthis-government-intensify/articleshow/137063789.cms"
+    ],
+    [
+      "congo",
+      "Bélico",
+      "África",
+      "Conflicto en el este de la RDC",
+      "Ejército congoleño y aliados contra el M23 y otras fuerzas según el frente",
+      29,
+      -1.7,
+      "Este de la República Democrática del Congo",
+      "2026-12-09",
+      "La ONU alertó de combates, ataques de grupos armados y desplazamientos. La ubicación marca la región, donde operan varios grupos con alianzas distintas.",
+      "https://www.youtube.com/watch?v=MeSfBFnXb0k"
+    ],
+    [
+      "myanmar",
+      "Bélico",
+      "Asia",
+      "Guerra civil en Myanmar",
+      "Junta militar contra fuerzas de resistencia y organizaciones armadas étnicas",
+      96,
+      21,
+      "Myanmar",
+      "",
+      "Conflicto con varios frentes. Las organizaciones que combaten a la junta tienen mandos y objetivos propios.",
+      "https://www.cfr.org/global-conflict-tracker/dashboard"
+    ],
+    [
+      "haiti",
+      "Bélico",
+      "América",
+      "Violencia armada en Haití",
+      "Grupos armados frente a la policía haitiana y sus apoyos internacionales",
+      -72.34,
+      18.55,
+      "Puerto Príncipe y alrededores",
+      "",
+      "La violencia y el control territorial de las bandas dificultan el acceso a servicios. El marcador indica la capital, donde se concentra parte de la crisis.",
+      "https://www.cfr.org/global-conflict-tracker/dashboard"
+    ],
+    [
+      "taiwan",
+      "Diplomático",
+      "Asia",
+      "Tensión en el estrecho de Taiwán",
+      "Pekín y Taipéi, con Estados Unidos como actor externo",
+      120,
+      24,
+      "Estrecho de Taiwán",
+      "",
+      "Pekín reclama Taiwán, que se gobierna de forma autónoma. La ficha recoge una tensión territorial y militar.",
+      "https://www.cfr.org/global-conflict-tracker/dashboard"
+    ],
+    [
+      "mar-china",
+      "Diplomático",
+      "Asia",
+      "Disputas en el mar de China Meridional",
+      "China y varios países ribereños, entre ellos Filipinas y Vietnam",
+      114,
+      12,
+      "Mar de China Meridional",
+      "",
+      "Se superponen reivindicaciones de soberanía y derechos marítimos. Los actores y el objeto de la disputa cambian según la zona.",
+      "https://www.cfr.org/global-conflict-tracker/dashboard"
+    ],
+    [
+      "ue-china",
+      "Económico",
+      "Europa",
+      "Cuotas europeas a los híbridos",
+      "Unión Europea, China y otros exportadores afectados",
+      4.35,
+      50.85,
+      "Bruselas · sede de la decisión",
+      "2026-11-24",
+      "La Comisión anunció cupos provisionales por país para ciertos híbridos importados, con entrada en vigor prevista el 1 de diciembre. La medida surgió tras conversaciones con China y se aplica a importaciones de distintos orígenes.",
+      "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2564/IP_26_2564_EN.pdf"
+    ],
+    [
+      "cachemira",
+      "Diplomático",
+      "Asia",
+      "Disputa por Cachemira",
+      "India y Pakistán",
+      74.8,
+      34,
+      "Cachemira",
+      "",
+      "La disputa territorial incluye una línea de control y episodios de escalada. El punto indica la región y la ficha sigue la disputa de fondo.",
+      "https://www.cfr.org/global-conflict-tracker/dashboard"
+    ],
+    [
+      "corea",
+      "Diplomático",
+      "Asia",
+      "Tensión en la península de Corea",
+      "Corea del Norte frente a Corea del Sur y Estados Unidos",
+      127,
+      38,
+      "Península de Corea",
+      "",
+      "La rivalidad combina disuasión militar, programas de armamento y relaciones diplomáticas.",
+      "https://www.cfr.org/global-conflict-tracker/dashboard"
+    ],
+    [
+      "armenia",
+      "Diplomático",
+      "Europa y Asia",
+      "Relaciones entre Armenia y Azerbaiyán",
+      "Armenia y Azerbaiyán",
+      46,
+      40,
+      "Cáucaso meridional",
+      "",
+      "La disputa territorial y el proceso de normalización tienen trayectorias distintas. Esta ficha sigue las negociaciones y la delimitación de la frontera.",
+      "https://www.cfr.org/global-conflict-tracker/dashboard"
+    ],
+    [
+      "chips-eeuu-china",
+      "Económico",
+      "América",
+      "Controles de exportación de chips",
+      "Estados Unidos y China",
+      -77,
+      38.9,
+      "Washington · sede de las autoridades estadounidenses",
+      "",
+      "China impugnó ante la OMC restricciones estadounidenses a chips avanzados y tecnologías relacionadas. Washington invocó razones de seguridad nacional. La OMC registra el expediente DS615 en consultas.",
+      "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds615_e.htm"
+    ]
+  ]
+}
