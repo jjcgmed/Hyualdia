@@ -18,3 +18,4 @@
 .world-case dt{font-weight:700}
 
 .world-marker[data-case="polonia"]{margin-left:-11px;margin-top:-5px}
+.podcast{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding:1rem 0;font:16px/1.5 system-ui}.podcast strong{color:var(--red);font-size:1.15rem}.podcast audio{flex:1 1 270px;min-width:0;max-width:100%}.podcast a{font-size:.9rem}

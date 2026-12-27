@@ -36,7 +36,14 @@ function art(a){
 const brief=(a,i)=>`<section><b>${i<3?'0'+(i+1)+' / ':''}${e(a.tema)}</b><h2>${link(a)}</h2>${i===0?art(a):''}<p>${e(a.bajada)}</p><small>${e(a.zona)} · ${a.min} min</small></section>`
 for(const d of editions){
  const A=d.articulos
- const cover=`<div class="top"><div>${brief(A[0],0)}</div><aside>${list(A.slice(1,3),(a,i)=>brief(a,i+1))}</aside></div><details class="summary"><summary>El mundo en 3 minutos</summary>${list(A,a=>`<p>${link(a)} · ${e(a.bajada)}</p>`)}</details><div class="grid">${list(A.slice(3),(a,i)=>brief(a,i+3))}</div><h2 id="juegos">¿Cuánto sabes de hoy?</h2>${list(d.quiz,([q,opts,n,why],i)=>`<section data-test="${d.key}-${i}" data-ok="${n}"><h3>${e(q)}</h3>${list(opts,o=>`<button>${e(o)}</button>`)}<p hidden>${e(why)}</p></section>`)}<h2>Sudoku exprés</h2><p>Coloca del 1 al 4 en cada fila, columna y bloque de 2 × 2.</p><div id="sudoku" data-day="${d.key}"></div><button id="check">Comprobar</button><output></output>`
+ const episode=editions.find(x=>x.fecha===d.fecha && x.key<=d.key && fs.existsSync('podcast/'+x.key+'.mp3'))
+ let player=''
+ if(episode){
+  const audio=episode.key+'.mp3'
+  fs.copyFileSync('podcast/'+audio,'public/'+audio)
+  player=`<section class="podcast" aria-label="Pódcast"><div><strong>Hyualdía en tres minutos</strong><br><small>${episode.stamp} · Voces de IA</small></div><audio controls preload="none" aria-label="Escuchar el resumen de noticias" src="${audio}"></audio><a href="${audio}" download>Descargar MP3</a></section>`
+ }
+ const cover=`${player}<div class="top"><div>${brief(A[0],0)}</div><aside>${list(A.slice(1,3),(a,i)=>brief(a,i+1))}</aside></div><details class="summary"><summary>El mundo en 3 minutos</summary>${list(A,a=>`<p>${link(a)} · ${e(a.bajada)}</p>`)}</details><div class="grid">${list(A.slice(3),(a,i)=>brief(a,i+3))}</div><h2 id="juegos">¿Cuánto sabes de hoy?</h2>${list(d.quiz,([q,opts,n,why],i)=>`<section data-test="${d.key}-${i}" data-ok="${n}"><h3>${e(q)}</h3>${list(opts,o=>`<button>${e(o)}</button>`)}<p hidden>${e(why)}</p></section>`)}<h2>Sudoku exprés</h2><p>Coloca del 1 al 4 en cada fila, columna y bloque de 2 × 2.</p><div id="sudoku" data-day="${d.key}"></div><button id="check">Comprobar</button><output></output>`
  page(d.key+'.html','Edición '+d.fecha,d,cover)
  if(d===latest)page('index.html','Portada',d,cover.replace('<details class="summary">',specialPages({page,d,all,editions,e,read,write,link})+'<details class="summary">'))
  for(const a of A){

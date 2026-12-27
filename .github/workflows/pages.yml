@@ -2,7 +2,7 @@ name: Publicar Hyualdía
 on:
   push:
     branches: [main]
-    paths: ['ediciones/**', 'generar.mjs', 'estilo.css', 'lector.js', 'correcciones.json']
+    paths: ['podcast/**', 'ediciones/**', 'generar.mjs', 'estilo.css', 'lector.js', 'correcciones.json']
   workflow_dispatch:
 permissions:
   contents: read
