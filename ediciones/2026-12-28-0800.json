@@ -1,0 +1,397 @@
+{
+  "fecha": "2026-12-28",
+  "hora": "08:00",
+  "articulos": [
+    {
+      "id": "serbia-saicic-victoria",
+      "tema": "Internacional",
+      "zona": "Europa",
+      "titulo": "El candidato estudiantil arrasa en Serbia y consolida el cambio de ciclo",
+      "bajada": "Radomir Šaičić obtuvo el 84,75 % con casi el 98 % de las mesas escrutadas. El resultado es aún preliminar, pero evita una segunda vuelta.",
+      "cuerpo": {
+        "El resultado": "El profesor de Química Radomir Šaičić, respaldado por el movimiento estudiantil, reunió el 84,75 % de los votos con cerca del 98 % de los colegios procesados por la comisión electoral. Ivica Dačić, ministro del Interior saliente y dirigente socialista, quedó en el 8,5 %. La magnitud de la diferencia permite dar por decidida la elección, aunque la proclamación formal exige completar el escrutinio y resolver posibles recursos.",
+        "Seguimiento de la edición anterior": "La edición del domingo abrió las urnas como prueba para el movimiento que ganó las legislativas de octubre. La victoria presidencial confirma ese mandato, pero la jefatura del Estado serbia tiene funciones principalmente representativas: la formación del Gobierno y la mayoría parlamentaria seguirán determinando la política cotidiana.",
+        "Una participación menor": "A las 18.00 había votado el 30,17 % del censo, según la comisión electoral, claramente por debajo de anteriores presidenciales. La abstención estuvo influida por el boicot promovido por el expresidente Aleksandar Vučić y obliga a distinguir entre el porcentaje del ganador y el respaldo sobre el conjunto del censo.",
+        "La fábrica sigue en segundo plano": "La campaña quedó atravesada por la explosión de la planta de explosivos de Barič, que dejó veinte muertos y más de 1.700 heridos el 12 de diciembre. El resultado electoral no resuelve la investigación de la causa, la reconstrucción ni la atención a los afectados.",
+        "Qué cambia": "El movimiento estudiantil controla ya la mayoría parlamentaria y la presidencia. Su examen pasa ahora de ganar elecciones a formar un Ejecutivo estable, garantizar medios libres y convertir las promesas anticorrupción en reglas e instituciones."
+      },
+      "fuentes": [
+        [
+          "AFP",
+          "2026-12-28",
+          "https://www.afp.com/en/student-backed-professor-radomir-saicic-wins-serbia-presidential-vote"
+        ],
+        [
+          "BTA",
+          "2026-12-27",
+          "https://www.bta.bg/en/news/balkans/1274098-student-movement-candidate-saicic-wins-serbia-s-presidential-election-by-landsli"
+        ],
+        [
+          "Comisión Electoral de Serbia",
+          "2026-12-27",
+          "https://www.rik.parlament.gov.rs/vest/en/4868/sixth-regular-press-conference-of-the-republic-electoral-commission.php"
+        ]
+      ]
+    },
+    {
+      "id": "ucrania-doce-muertos-tregua",
+      "tema": "Internacional",
+      "zona": "Europa",
+      "titulo": "Los ataques dejan doce muertos en Ucrania mientras Moscú rechaza una tregua permanente",
+      "bajada": "El balance agregado por AP incluye víctimas en seis regiones. Rusia mantiene las pausas de Año Nuevo y Navidad ortodoxa, pero descarta prolongarlas indefinidamente.",
+      "cuerpo": {
+        "El balance": "Autoridades regionales ucranianas comunicaron doce muertes en ataques rusos durante el domingo. Donetsk y Járkiv registraron cuatro fallecidos cada una; también hubo víctimas en Zaporiyia, Ivano-Frankivsk, Kiev y Mykolaiv. Los recuentos publicados por las agencias no coinciden porque cerraron en horas distintas: Reuters contabilizaba siete en su despacho sobre la negociación.",
+        "Después de la primera pausa": "La primera tregua navideña de 48 horas terminó el viernes por la noche. Poco después regresaron los ataques de largo alcance. Están previstas otras dos pausas: del 31 de diciembre al 2 de enero y del 6 al 8 de enero.",
+        "La posición rusa": "El ministro ruso de Exteriores, Serguéi Lavrov, dijo que Moscú no aceptará una tregua permanente porque, según su versión, Kiev la usaría para reagruparse. Ucrania había propuesto enlazar las pausas festivas y prolongarlas después del 8 de enero. La declaración acredita una divergencia negociadora, no el fracaso definitivo de las conversaciones.",
+        "Bajo la lupa · Dos cifras no son dos realidades": "Un balance de siete y otro de doce pueden describir el mismo día con diferentes horas de cierre y criterios territoriales. La cifra más amplia se apoya en partes de seis administraciones ucranianas. Ninguna permite verificar de forma independiente cada ataque en tiempo real.",
+        "Qué vigilar": "La prueba inmediata será si la pausa de Año Nuevo reduce de verdad los ataques de largo alcance y las hostilidades del frente. También importa si Estados Unidos publica un mecanismo común de verificación, porque las acusaciones cruzadas dominaron la primera tregua."
+      },
+      "fuentes": [
+        [
+          "Associated Press",
+          "2026-12-28",
+          "https://apnews.com/article/9fd306598d2b106ded121d8a7ce0b11c"
+        ],
+        [
+          "Reuters",
+          "2026-12-28",
+          "https://www.reuters.com/world/europe/russia-wont-agree-permanent-ceasefire-lavrov-tells-tass-2026-12-28/"
+        ],
+        [
+          "Reuters · contexto de las pausas",
+          "2026-12-25",
+          "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/"
+        ]
+      ]
+    },
+    {
+      "id": "chips-ia-controles-eeuu",
+      "tema": "PitipAI",
+      "zona": "Estados Unidos y China",
+      "titulo": "Estados Unidos endurecerá el control de los chips de IA pese al rechazo de Trump",
+      "bajada": "El presidente no firmará ni vetará la ley y permitirá que entre en vigor el 1 de enero. La norma exige localizar chips exportados y restringe los modelos más avanzados.",
+      "cuerpo": {
+        "Qué cambia": "La Ley de Modernización de los Controles de Exportación de 2026 entrará en vigor el 1 de enero sin la firma del presidente. Donald Trump anunció que no la suscribirá, pero tampoco ejercerá el veto. El Congreso la había aprobado por unanimidad.",
+        "Las obligaciones": "La norma exige mecanismos de verificación de ubicación u otras salvaguardas para detectar desvíos de chips, eleva las sanciones por incumplir los controles y obliga a coordinar con países aliados las restricciones sobre equipos de fabricación de semiconductores. También impide vender a China las variantes más avanzadas de la familia Blackwell de Nvidia y refuerza la notificación al Congreso de otras autorizaciones.",
+        "PitipAI · Para quién cambia": "El efecto inmediato recae en fabricantes, distribuidores, centros de datos y autoridades aduaneras, no en la disponibilidad cotidiana de ChatGPT, Claude o Gemini para usuarios españoles. A medio plazo puede alterar dónde se instalan los centros de cálculo, qué aceleradores están disponibles en China y el coste de entrenar modelos.",
+        "La discrepancia política": "Trump había dicho tres días antes que firmaría el texto. Ahora sostiene que dañará la relación con Pekín y a la industria estadounidense. Los promotores de la ley argumentan que el seguimiento es necesario tras casos de chips desviados y por el posible uso militar de sistemas avanzados.",
+        "Bajo la lupa": "Que una ley restrinja hardware no significa que detenga por sí sola el desarrollo de IA en China. La eficacia dependerá de la trazabilidad real, de los controles de terceros países y de la capacidad china para sustituir componentes."
+      },
+      "fuentes": [
+        [
+          "Associated Press",
+          "2026-12-27",
+          "https://cmg-cmg-tv-10080-prod.web.arc-cdn.net/news/national/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/HB7INSZKGVBLNGVBPJQMY7UMPU/"
+        ],
+        [
+          "Reuters",
+          "2026-12-27",
+          "https://www.fidelity.com/news/article/technology/202612271747RTRSNEWSCOMBINED_L6N48205X_1"
+        ],
+        [
+          "CBS News",
+          "2026-12-27",
+          "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+        ]
+      ]
+    },
+    {
+      "id": "sudan-etiopia-escalada",
+      "tema": "Internacional",
+      "zona": "África",
+      "titulo": "Sudán retira a su embajador y acusa a Etiopía de abrir un nuevo frente",
+      "bajada": "Jartum cerró el paso de Gallabat-Metema y atribuyó apoyo etíope a las Fuerzas de Apoyo Rápido. Addis Abeba niega las acusaciones.",
+      "cuerpo": {
+        "La escalada diplomática": "El Gobierno sudanés dirigido por los militares llamó a consultas a su embajador en Addis Abeba y cerró el principal paso fronterizo de Gallabat-Metema. Su Consejo de Seguridad y Defensa calificó a Etiopía de Estado agresor.",
+        "La acusación": "Los ministros sudaneses de Exteriores y Defensa afirmaron que fuerzas de las RSF entraron desde Etiopía y que aeronaves etíopes participaron en ataques del 25 de diciembre. Es una acusación de una de las partes y no ha sido verificada de forma independiente.",
+        "La respuesta etíope": "Etiopía niega apoyar a las RSF y acusa a su vez al Ejército sudanés de respaldar a grupos armados etíopes, incluido el Frente Popular de Liberación de Tigray. Las dos versiones contienen afirmaciones militares que requieren pruebas adicionales.",
+        "Por qué importa": "La guerra civil sudanesa ya ha desplazado a millones de personas. Un frente oriental y el cierre de un paso comercial pueden ampliar el conflicto, cortar rutas de suministro y tensar a la Unión Africana, cuya sede está en Addis Abeba.",
+        "Qué vigilar": "Importan la reapertura del cruce, una investigación sobre los supuestos vuelos y la intervención de mediadores africanos. La retirada de un embajador es una señal grave, pero todavía reversible."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2026-12-27",
+          "https://www.reuters.com/world/africa/sudan-says-it-recalled-ambassador-ethiopias-addis-ababa-after-border-conflict-2026-12-27/"
+        ],
+        [
+          "Sudan Tribune",
+          "2026-12-27",
+          "https://sudantribune.com/article/322831"
+        ],
+        [
+          "Anadolu",
+          "2026-12-27",
+          "https://www.aa.com.tr/en/world/sudan-recalls-ambassador-to-ethiopia-accuses-ethiopian-aircraft-of-attacking-its-territory/4172762"
+        ]
+      ]
+    },
+    {
+      "id": "rey-consultas-investidura",
+      "tema": "España",
+      "zona": "España",
+      "titulo": "El rey abre las consultas para proponer candidato a la Presidencia",
+      "bajada": "Felipe VI recibirá hoy a seis fuerzas y mañana a Vox, PSOE y PP. Feijóo tiene garantizado el apoyo de Vox, pero ambos partidos aún negocian el futuro Gobierno.",
+      "cuerpo": {
+        "El calendario": "La ronda comienza a las 10.30 con Cristina Ibarrola, de UPN. Durante el lunes pasarán por Zarzuela representantes de Coalición Canaria, Municipalistas Primero Canarias, PNV, Compromís y Frente Amplio. El martes será el turno de Santiago Abascal, Francina Armengol y Alberto Núñez Feijóo.",
+        "Cinco ausencias": "ERC, Junts, EH Bildu, BNG y Adelante Andalucía han declinado acudir. Su ausencia no impide el procedimiento: el artículo 99 de la Constitución encarga al rey consultar a los representantes designados por los grupos y proponer un candidato a través de la Presidencia del Congreso.",
+        "Qué está decidido": "Vox ha asegurado que apoyará la investidura de Feijóo, de modo que PP y Vox suman la mayoría absoluta necesaria en primera votación. La fecha del pleno aún no está fijada; el PP aspira a celebrarlo en la semana del 11 de enero.",
+        "Qué sigue abierto": "El acuerdo programático y la posible entrada de Vox en el Consejo de Ministros continúan negociándose. El respaldo a la investidura no equivale por sí mismo a un pacto de coalición.",
+        "Cómo funciona la votación": "El candidato necesita mayoría absoluta en la primera votación. Si no la alcanza, puede ser elegido 48 horas después por mayoría simple. El plazo de dos meses para repetir elecciones empieza con la primera votación fallida, no con la ronda de consultas."
+      },
+      "fuentes": [
+        [
+          "Casa de S. M. el Rey",
+          "2026-12-28",
+          "https://www.casareal.es/ES/Paginas/home.aspx"
+        ],
+        [
+          "RTVE",
+          "2026-12-27",
+          "https://www.rtve.es/noticias/20261227/rey-consultas-partidos-investidura-feijoo-pp-vox-negocian/17375310.shtml"
+        ],
+        [
+          "EFE",
+          "2026-12-27",
+          "https://efe.com/espana/2026-12-27/ronda-consultas-rey-partidos/"
+        ]
+      ]
+    },
+    {
+      "id": "queensland-04u-no-ciclon",
+      "tema": "Naturaleza y planeta",
+      "zona": "Oceanía",
+      "titulo": "Queensland cancela la alerta de ciclón, pero mantiene el aviso por lluvias extremas",
+      "bajada": "La baja tropical 04U perdió fuerza antes de tocar tierra. La costa puede recibir más de 350 milímetros en 24 horas y sufrir inundaciones repentinas.",
+      "cuerpo": {
+        "Seguimiento": "La Oficina de Meteorología australiana ya no espera que 04U alcance la categoría de ciclón. A las 07.00 locales del lunes el sistema tenía vientos sostenidos de 55 kilómetros por hora, rachas de 85 y se encontraba a 40 kilómetros al norte de Cape Flattery.",
+        "Qué se ha cancelado": "El aviso de ciclón entre Cape Melville y Cape Tribulation quedó retirado y no se emitirán nuevos mapas de trayectoria. Es una mejora respecto a la previsión de la edición de anoche, que aún contemplaba un ciclón de categoría uno.",
+        "El peligro que permanece": "Una alerta meteorológica severa prevé acumulados de 120 a 180 milímetros en seis horas en la franja costera y más de 350 en 24 horas. Entre Wujal Wujal y Cape Flattery son posibles hasta 240 milímetros en seis horas, cantidad capaz de producir inundaciones repentinas peligrosas.",
+        "La cifra del día": "Lizard Island ya había registrado 193 milímetros. El sistema cruzará la costa entre Cape Melville y Cooktown y seguirá debilitándose tierra adentro, aunque la lluvia intensa puede continuar hasta el martes.",
+        "Lección práctica": "La reducción de la velocidad del viento no elimina el riesgo hidrológico. Conviene seguir los avisos por cuencas y carreteras, no solo el nombre o la categoría del sistema."
+      },
+      "fuentes": [
+        [
+          "Bureau of Meteorology de Australia",
+          "2026-12-28",
+          "https://data.theweather.com.au/access/clients/bommobile/marine_warning.jsp?id=IDQ20023"
+        ],
+        [
+          "ABC News Australia",
+          "2026-12-28",
+          "https://www.abc.net.au/news/2026-12-28/cape-york-tropical-low-04u/107539260"
+        ]
+      ]
+    },
+    {
+      "id": "muro-tierra-tohono",
+      "tema": "Internacional",
+      "zona": "América",
+      "titulo": "Un tribunal frena temporalmente el muro fronterizo en territorio tohono",
+      "bajada": "La orden impide al Gobierno estadounidense ocupar las tierras mientras se estudia la petición urgente de la nación indígena. No es una sentencia definitiva.",
+      "cuerpo": {
+        "La decisión": "Un panel del Tribunal de Apelaciones del Distrito de Columbia ordenó por dos votos a uno que la Administración Trump no atraviese ni ocupe las tierras reclamadas por la nación Tohono O’odham mientras resuelve su solicitud de medidas cautelares.",
+        "El litigio": "La comunidad indígena intenta impedir la construcción de una barrera en una franja del desierto de Sonora, en Arizona, junto a México. Un tribunal inferior rechazó sus argumentos en agosto y el recurso sigue abierto.",
+        "Bajo la lupa · Qué significa": "La orden conserva el estado actual del terreno. No reconoce todavía la soberanía reclamada ni anula el proyecto completo. Su finalidad es evitar que las obras hagan irreversible el daño antes de que el tribunal examine la petición urgente.",
+        "El desacuerdo judicial": "Las juezas Cornelia Pillard y Patricia Millett apoyaron la suspensión. Gregory Katsas votó en contra. La división muestra que el fondo del caso sigue disputado.",
+        "Por qué importa": "El conflicto enfrenta la política federal de control fronterizo con derechos territoriales, ambientales y culturales indígenas. El próximo paso será la resolución de la medida cautelar y, después, el examen del recurso."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2026-12-28",
+          "https://www.reuters.com/legal/government/us-court-temporarily-blocks-border-wall-opposed-by-native-americans-2026-12-28/"
+        ],
+        [
+          "MarketScreener · despacho Reuters",
+          "2026-12-28",
+          "https://uk.marketscreener.com/news/us-court-temporarily-blocks-border-wall-opposed-by-native-americans-ce7959dbdc8ff125"
+        ]
+      ]
+    },
+    {
+      "id": "china-beneficios-industriales",
+      "tema": "Economía y dinero",
+      "zona": "Asia",
+      "titulo": "Los beneficios industriales de China frenan mientras la electrónica se despega",
+      "bajada": "El beneficio creció un 4,9 % interanual en noviembre, lejos del 20,1 % de octubre. En los once primeros meses aumentó un 14,8 %, con grandes diferencias entre sectores.",
+      "cuerpo": {
+        "La desaceleración": "Las empresas industriales chinas de cierto tamaño elevaron sus beneficios un 4,9 % en noviembre respecto al mismo mes de 2025. El avance sigue siendo positivo, pero se moderó desde el 20,1 % de octubre.",
+        "La cifra acumulada": "Entre enero y noviembre los beneficios sumaron 7,45 billones de yuanes y crecieron un 14,8 %. El ritmo fue inferior al 16 % acumulado hasta octubre. Los ingresos aumentaron un 6,6 % y los costes un 6,2 %.",
+        "Dos economías dentro de una": "La fabricación de ordenadores, comunicaciones y electrónica duplicó sus beneficios en el acumulado. En cambio, la industria del automóvil cayó un 28,5 % y la metalurgia ferrosa, vinculada al acero, un 25,4 %. Los muebles retrocedieron un 41,7 %.",
+        "Qué explica la diferencia": "La oficina estadística atribuye parte del impulso a la demanda de chips, terminales inteligentes y automatización. La debilidad del consumo interno, el mercado inmobiliario y el empleo continúa limitando a sectores tradicionales.",
+        "Cómo leer el dato": "Un crecimiento anual del beneficio no significa que todas las fábricas mejoren ni que la demanda interna se haya recuperado. El dato agregado combina industrias tecnológicas en expansión con otras en contracción."
+      },
+      "fuentes": [
+        [
+          "Oficina Nacional de Estadística de China",
+          "2026-12-27",
+          "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966160.html"
+        ],
+        [
+          "Reuters",
+          "2026-12-27",
+          "https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/"
+        ]
+      ]
+    },
+    {
+      "id": "alcoy-agenda-lunes",
+      "tema": "Marilauri",
+      "zona": "Alcoy",
+      "titulo": "Alcoy abre la última semana del año con agenda municipal y Navidad en marcha",
+      "bajada": "La Junta de Portavoces se reúne a las 09.00 y la Junta de Gobierno a las 09.30. La programación navideña continúa hasta el 10 de enero.",
+      "cuerpo": {
+        "La mañana municipal": "La agenda del Ayuntamiento fija la Junta de Portavoces a las 09.00 en Alcaldía y la Junta de Gobierno a las 09.30 en la sala de comisiones. Son reuniones de trabajo institucional; la agenda publicada no equivale a un adelanto de los acuerdos que puedan adoptarse.",
+        "Marilauri · Qué consultar hoy": "Quien necesite información sobre decisiones municipales debe esperar a las actas o comunicados posteriores. La web municipal incluye además comparecencias en medios durante el lunes y el martes, pero conviene comprobar cambios de última hora.",
+        "La Navidad alcoyana": "La programación Alcoi Ciutat del Nadal se prolonga hasta el 10 de enero e incluye el Betlem de Tirisiti, la ruta de belenes y los actos previos a Les Pastoretes, el Bando Real y la Cabalgata. Cada actividad tiene aforo y horario propios.",
+        "Agenda, no promesa": "Las páginas institucionales acreditan la convocatoria y el calendario, no que un acto vaya a celebrarse sin modificaciones. Antes de desplazarse conviene revisar la ficha concreta y la disponibilidad de entradas.",
+        "El contexto local": "La última semana del año concentra reuniones ordinarias y preparativos de Reyes. Separar agenda de noticia evita presentar como decisión pública algo que todavía no ha sido acordado."
+      },
+      "fuentes": [
+        [
+          "Ayuntamiento de Alcoy · agenda",
+          "2026-12-28",
+          "https://www.alcoi.org/es/ayuntamiento/agenda.html"
+        ],
+        [
+          "Turisme Comunitat Valenciana",
+          "2026-12-27",
+          "https://www.comunitatvalenciana.com/es/alacant-alicante/alcoi-alcoy/eventos/navidad-alcoy"
+        ]
+      ]
+    },
+    {
+      "id": "hierro-dalian-singapur",
+      "tema": "Chumo",
+      "zona": "Mercados mundiales",
+      "titulo": "El mineral de hierro abre estable entre inventarios altos y demanda débil",
+      "bajada": "El futuro de mayo en Dalian subía un 0,24 % hasta 623 yuanes por tonelada; el de enero en Singapur cedía un 0,23 % a 85,55 dólares.",
+      "cuerpo": {
+        "La lectura de mercado": "En la primera parte de la sesión asiática del lunes 28, el contrato de mayo más negociado en la Bolsa de Materias Primas de Dalian cotizaba a 623 yuanes por tonelada. El futuro de enero de la Bolsa de Singapur se situaba en 85,55 dólares por tonelada. Son precios de futuros e intradía, no cotizaciones al contado ni cierres.",
+        "Las dos fuerzas": "La reposición de existencias por compradores ofrecía apoyo después de las caídas previas. En sentido contrario, aumentaban los inventarios portuarios chinos y la demanda estacional de las acerías seguía débil.",
+        "Chumo · La señal industrial": "Al cierre del viernes, Dalian había ganado solo un 0,2 % en la semana. La producción diaria de arrabio de la muestra de Mysteel cayó un 0,6 % semanal hasta 2,23 millones de toneladas, mínimo de nueve meses, y solo el 7 % de las acerías estudiadas operaba con beneficio.",
+        "Qué significa para España": "El mineral marca parte del coste de la siderurgia primaria mundial, pero no determina por sí solo el precio español del acero. Para trasladarlo a fabricantes y chatarreros hay que añadir energía, transporte, derechos de emisión, tipo de cambio y la oferta europea de chatarra.",
+        "Qué vigilar": "Los inventarios en los puertos chinos, la actividad de altos hornos y la nueva oferta de Simandou dirán si la estabilidad actual es un suelo o una pausa en una tendencia bajista."
+      },
+      "fuentes": [
+        [
+          "Longbridge · datos Reuters",
+          "2026-12-28",
+          "https://longbridge.com/events/10000461"
+        ],
+        [
+          "Reuters en Business Recorder",
+          "2026-12-27",
+          "https://www.brecorder.com/news/amp/40455452"
+        ]
+      ]
+    },
+    {
+      "id": "real-madrid-barca-valencia-girona",
+      "tema": "Chumo",
+      "zona": "España",
+      "titulo": "El Real Madrid gana 107-89 en Barcelona y Valencia Basket se impone en Girona",
+      "bajada": "Los dos resultados son finales de la jornada 14 de la Liga Endesa. El Madrid conserva el pleno de catorce victorias.",
+      "cuerpo": {
+        "El clásico": "El Real Madrid venció al Barça por 89-107 en el partido cerrado el domingo por la noche. El resultado mantiene al conjunto madrileño con catorce triunfos en catorce jornadas.",
+        "Valencia Basket": "Valencia Basket ganó 92-97 en la pista del Girona y alcanza un balance de diez victorias y cuatro derrotas. El marcador es definitivo, no una previsión de calendario.",
+        "Chumo · Por qué importan": "El pleno madridista abre distancia en la fase regular, mientras Valencia se mantiene en el grupo alto. Un partido concreto no decide el título, pero sí pesa en la clasificación y en futuros cruces.",
+        "La jornada": "Unicaja venció 89-78 en A Coruña y La Laguna Tenerife superó 105-88 a Bilbao, entre otros resultados. La clasificación debe leerse con el mismo número de partidos disputados.",
+        "Próximo control": "La ACB es la referencia para confirmar actas, horarios y posibles cambios. Las crónicas pueden añadir rendimiento individual, pero el resultado oficial es el dato estable."
+      },
+      "fuentes": [
+        [
+          "ACB",
+          "2026-12-27",
+          "https://live.acb.com/en/partidos/barca-vs-real-madrid-105500/jugadas"
+        ],
+        [
+          "El País · resultados ACB",
+          "2026-12-28",
+          "https://elpais.com/deportes/resultados/baloncesto/acb/2026_2027/calendario/regular_a/"
+        ]
+      ]
+    }
+  ],
+  "conflictos": [
+    [
+      "ucrania",
+      "Bélico",
+      "Europa",
+      "La tregua navideña termina con doce muertos en ataques",
+      "Rusia contra Ucrania",
+      30.52,
+      50.45,
+      "Ucrania, con víctimas en seis regiones",
+      "2026-12-27",
+      "Autoridades regionales ucranianas comunicaron doce muertes tras el fin de la primera pausa festiva. Moscú rechazó convertir las treguas de Año Nuevo y Navidad ortodoxa en un alto el fuego permanente.",
+      "https://apnews.com/article/9fd306598d2b106ded121d8a7ce0b11c"
+    ],
+    [
+      "sudan",
+      "Diplomático",
+      "África",
+      "Sudán acusa a Etiopía y retira a su embajador",
+      "Gobierno sudanés; Etiopía; Fuerzas de Apoyo Rápido",
+      35.48,
+      12.96,
+      "Gallabat-Metema, frontera entre Sudán y Etiopía",
+      "2026-12-27",
+      "Sudán cerró el paso fronterizo, llamó a consultas a su embajador y acusó a Etiopía de apoyar a las RSF. Addis Abeba niega las acusaciones y formula señalamientos propios contra el Ejército sudanés.",
+      "https://www.reuters.com/world/africa/sudan-says-it-recalled-ambassador-ethiopias-addis-ababa-after-border-conflict-2026-12-27/"
+    ]
+  ],
+  "quiz": [
+    [
+      "¿Qué porcentaje obtuvo Šaičić con casi todo el escrutinio procesado?",
+      [
+        "54,75 %",
+        "64,75 %",
+        "84,75 %"
+      ],
+      2,
+      "La comisión electoral le atribuía el 84,75 % con cerca del 98 % de las mesas procesadas."
+    ],
+    [
+      "¿Qué sigue siendo peligroso en Queensland aunque 04U no sea ciclón?",
+      [
+        "La lluvia extrema y las inundaciones",
+        "Una erupción volcánica",
+        "La sequía"
+      ],
+      0,
+      "La alerta por ciclón se canceló, pero seguían posibles acumulados superiores a 350 milímetros en 24 horas."
+    ],
+    [
+      "¿A quién afecta primero la nueva ley estadounidense de chips de IA?",
+      [
+        "A fabricantes, distribuidores y centros de datos",
+        "Solo a usuarios españoles de ChatGPT",
+        "A las bibliotecas públicas"
+      ],
+      0,
+      "La norma regula exportación, trazabilidad y equipos avanzados; no cambia de inmediato el acceso cotidiano a los asistentes."
+    ],
+    [
+      "¿Qué resultado del mercado de hierro es una cotización al contado?",
+      [
+        "623 yuanes en Dalian",
+        "85,55 dólares en Singapur",
+        "Ninguno de los dos"
+      ],
+      2,
+      "Ambos son futuros intradía: mayo en Dalian y enero en Singapur."
+    ],
+    [
+      "¿Qué necesita un candidato a presidente del Gobierno en la primera votación?",
+      [
+        "Mayoría absoluta",
+        "Mayoría simple",
+        "Unanimidad"
+      ],
+      0,
+      "La mayoría simple solo basta en una segunda votación celebrada 48 horas después."
+    ]
+  ]
+}
