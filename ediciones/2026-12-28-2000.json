@@ -1,0 +1,198 @@
+{
+  "fecha": "2026-12-28",
+  "hora": "20:00",
+  "articulos": [
+    {
+      "id": "taiz-mercado-muertos",
+      "tema": "Internacional",
+      "zona": "Oriente Próximo",
+      "titulo": "Un ataque mata al menos a doce personas en un mercado de Taiz y los bandos se acusan",
+      "bajada": "Los hutíes hablan de un bombardeo saudí; el Gobierno yemení atribuye la explosión a un misil hutí. AP recoge doce muertos y 40 heridos, mientras Reuters había informado de 18 fallecidos.",
+      "cuerpo": {
+        "Lo confirmado": "Un mercado mayorista de la provincia yemení de Taiz sufrió el domingo una explosión con víctimas civiles. El Ministerio de Sanidad controlado por los hutíes comunicó el lunes al menos doce muertos y 40 heridos. Un despacho de Reuters publicado el domingo recogió un balance inicial de 18 muertos.",
+        "Dos versiones": "Los hutíes atribuyen el ataque a Arabia Saudí. El Gobierno yemení, apoyado por Riad, afirma que los hutíes lanzaron 14 misiles balísticos y drones y que uno impactó en el mercado. Ninguna de las partes aportó pruebas suficientes y AP no pudo verificar la autoría.",
+        "Bajo la lupa · Por qué difieren las cifras": "Los balances proceden de actores enfrentados y se actualizaron en momentos distintos. La discrepancia no permite escoger una cifra definitiva: sí permite afirmar que hubo un ataque letal y que la atribución sigue abierta.",
+        "El contexto": "Los combates entre los hutíes, respaldados por Irán, y las fuerzas del Gobierno, respaldadas por Arabia Saudí, se intensificaron en julio después de años de relativa calma tras la tregua auspiciada por la ONU en 2022. Taiz es un frente estratégico y una zona densamente poblada.",
+        "Qué vigilar": "Serían relevantes imágenes geolocalizadas, partes hospitalarios independientes y una investigación internacional que determine si el impacto fue aéreo o de un proyectil lanzado desde tierra."
+      },
+      "fuentes": [
+        [
+          "Associated Press",
+          "2026-12-28",
+          "https://apnews.com/article/3e732799de30514f3e64668d156ed648"
+        ],
+        [
+          "Reuters",
+          "2026-12-27",
+          "https://www.reuters.com/world/middle-east/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports-2026-12-27/"
+        ]
+      ]
+    },
+    {
+      "id": "gemini-guardas-criptoanalisis",
+      "tema": "PitipAI",
+      "zona": "Global",
+      "titulo": "Google empieza a bloquear en Gemini solicitudes para romper cifrados extendidos",
+      "bajada": "Las salvaguardas se despliegan en Gemini Carbon y Neon. Google mantiene el uso defensivo, educativo y de migración a criptografía poscuántica.",
+      "cuerpo": {
+        "El anuncio": "Google DeepMind comunicó el domingo que ha empezado a desplegar salvaguardas específicas en sus modelos Gemini Carbon y Neon para impedir que se utilicen para romper esquemas criptográficos ampliamente usados o debilitar sus supuestos matemáticos.",
+        "PitipAI · Qué cambia": "La actualización afecta a solicitudes muy concretas de criptoanálisis ofensivo. Los defensores pueden seguir portando código a criptografía poscuántica, revisando sistemas y trabajando con bibliotecas de seguridad. Google también hará más explícita esa prohibición en su política de uso.",
+        "Por qué ahora": "Google vincula la decisión a avances recientes en criptoanálisis asistido por IA y a una recomendación de organismos de seguridad estadounidenses para acelerar la migración poscuántica. La compañía no publica en el anuncio una tasa de aciertos o falsos positivos.",
+        "Una frontera difícil": "La misma herramienta puede servir para auditar un protocolo o para encontrar una vulnerabilidad explotable. Por eso el bloqueo se centra en el objetivo y el efecto de la petición, no en toda la enseñanza de criptografía ni en toda la investigación matemática.",
+        "Para quién está disponible": "El anuncio describe un despliegue en los modelos más recientes de Gemini, no un producto nuevo ni un cambio de acceso geográfico. El efecto práctico depende de la cuenta y de la interfaz desde la que se utilice el modelo."
+      },
+      "fuentes": [
+        [
+          "Google DeepMind",
+          "2026-12-27",
+          "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        ],
+        [
+          "Reuters",
+          "2026-12-27",
+          "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/"
+        ]
+      ]
+    },
+    {
+      "id": "compromis-no-feijoo",
+      "tema": "España",
+      "zona": "Comunitat Valenciana",
+      "titulo": "Compromís comunica al rey que votará contra la investidura de Feijóo",
+      "bajada": "Àgueda Micó anuncia una oposición firme y alerta de posibles retrocesos en las lenguas cooficiales. El PP mantiene el apoyo garantizado de Vox, pero sigue negociando el programa.",
+      "cuerpo": {
+        "El cambio respecto a la mañana": "Àgueda Micó acudió a la ronda de consultas de Felipe VI y trasladó que Compromís-Front Valencià votará contra Alberto Núñez Feijóo. La formación sí decidió acudir a Zarzuela, aunque mantiene su posición republicana, para exponer su criterio al jefe del Estado.",
+        "La preocupación valenciana": "Micó vinculó su negativa al auge de Vox y a la posibilidad de restringir el uso de las lenguas cooficiales en el Congreso. Afirmó que Compromís seguirá utilizando el valenciano y recurrirá ante el Tribunal Constitucional si la Mesa lo impide.",
+        "Qué cambia y qué no": "La posición de Compromís no altera la mayoría absoluta que PP y Vox suman si mantienen su compromiso. Sí completa el mapa de apoyos y rechazos antes de que el rey proponga candidato.",
+        "El acuerdo sigue abierto": "Vox ha garantizado sus votos, pero el pacto programático con el PP y la eventual entrada de Vox en el Ejecutivo aún no están cerrados. Un voto a favor de la investidura no permite inferir automáticamente una coalición.",
+        "Seguimiento": "La segunda jornada de consultas reunirá el martes a Vox, PSOE y PP. Después, el rey comunicará el candidato a la Presidencia y el Congreso fijará el pleno."
+      },
+      "fuentes": [
+        [
+          "EFE",
+          "2026-12-28",
+          "https://efe.com/comunidad-valenciana/2026-12-28/rey-ronda-de-consultas-agueda-mico/"
+        ],
+        [
+          "elDiario.es",
+          "2026-12-28",
+          "https://www.eldiario.es/politica/ultima-hora-ronda-consultas-rey-actualidad-politica-directo_6_13761064_1127465.html"
+        ],
+        [
+          "Casa de S. M. el Rey",
+          "2026-12-28",
+          "https://www.casareal.es/ES/Paginas/home.aspx"
+        ]
+      ]
+    },
+    {
+      "id": "alcoy-presupuestos-participativos",
+      "tema": "Marilauri",
+      "zona": "Alcoy",
+      "titulo": "Alcoy ejecutará diez proyectos elegidos en los presupuestos participativos de 2027",
+      "bajada": "El asfaltado de Entenza, la reposición de árboles secos y un pump track encabezan una lista que también incluye salud mental, rutas saludables y memoria festera.",
+      "cuerpo": {
+        "El resultado": "El Ayuntamiento de Alcoy anunció la selección de diez propuestas tras cerrar la votación ciudadana de los presupuestos participativos de 2027. Tres corresponden a inversiones y siete a gasto corriente, repartidas entre diez departamentos.",
+        "Las actuaciones visibles": "La lista incorpora el asfaltado de la calle Entenza, la replantación de árboles secos o muertos en la ciudad y la construcción de un pump track público y gratuito. Son actuaciones concretas, pero su ejecución dependerá de los expedientes y calendarios municipales.",
+        "La parte social": "También se aprobaron proyectos de salud mental y emocional, rutas saludables por el entorno natural, actividades para personas mayores, formación en primeros auxilios, memoria festera, igualdad y seguridad vial.",
+        "La cifra de participación": "La propuesta La Veu de la Festa obtuvo 676 votos y recibirá 16.050,65 euros del departamento de Fiestas. Las clases dirigidas al aire libre para mayores sumaron 333 votos y 3.000 euros; las charlas sobre accidentes de carretera, 68 votos y 10.000 euros.",
+        "Marilauri · Qué queda por comprobar": "La noticia acredita la selección, no la finalización de las obras. El seguimiento útil será la publicación de los proyectos, la contratación y el grado de ejecución de cada partida durante 2027."
+      },
+      "fuentes": [
+        [
+          "Cadena SER Radio Alcoy",
+          "2026-12-28",
+          "https://cadenaser.com/comunitat-valenciana/2026/12/28/sociedad-radio-alcoy/"
+        ],
+        [
+          "Ayuntamiento de Alcoy",
+          "2026-12-28",
+          "https://www.alcoi.org/es/portal/lista_noticias_por_anyo.jsp?anyo=2026"
+        ]
+      ]
+    },
+    {
+      "id": "hierro-dalian-cierre",
+      "tema": "Chumo",
+      "zona": "Mercados mundiales",
+      "titulo": "El hierro de Dalian cierra con una subida mínima mientras el acero chino reduce producción",
+      "bajada": "El contrato de mayo terminó en 622 yuanes por tonelada, un 0,08 % más. Los inventarios portuarios y el mantenimiento de altos hornos siguen limitando la demanda.",
+      "cuerpo": {
+        "El cierre": "El contrato de mineral de hierro de mayo más negociado en Dalian terminó el lunes en 622 yuanes por tonelada, un 0,08 % por encima del cierre anterior. Es un futuro chino y no un precio al contado aplicable directamente a una acería española.",
+        "La demanda industrial": "La producción media diaria de arrabio de las acerías incluidas en la muestra de Mysteel cayó a un mínimo de nueve meses por las paradas de mantenimiento de fin de año. El dato limita la demanda de mineral aunque algunos compradores repongan existencias.",
+        "El trasfondo chino": "La inversión en infraestructuras de China cayó un 6 % interanual entre enero y noviembre, según los datos recopilados por el mercado. Esa señal ayuda a explicar por qué una subida intradía no equivale a una recuperación sostenida del consumo de acero.",
+        "Chumo · Qué significa aquí": "Para la siderurgia española, el mineral es solo una parte del coste. También pesan la energía, el transporte, los derechos de emisión, el tipo de cambio y la chatarra. El cierre de Dalian no predice por sí solo el precio de la bobina o de la chatarra en España.",
+        "Qué vigilar": "Inventarios portuarios, utilización de altos hornos y nuevas exportaciones de Simandou serán las variables que permitan distinguir una estabilización de una nueva caída."
+      },
+      "fuentes": [
+        [
+          "Global Steel News",
+          "2026-12-28",
+          "https://www.innotechsteel.com/en/news/2026-12-28.html"
+        ],
+        [
+          "Longbridge · datos Reuters",
+          "2026-12-28",
+          "https://longbridge.com/events/10000461"
+        ]
+      ]
+    }
+  ],
+  "conflictos": [
+    [
+      "yemen",
+      "Bélico",
+      "Oriente Próximo",
+      "Ataque letal en un mercado de Taiz con autoría disputada",
+      "Hutíes; Gobierno yemení; Arabia Saudí",
+      44,
+      13.58,
+      "Provincia de Taiz, Yemen",
+      "2026-12-27",
+      "Un mercado mayorista sufrió una explosión con al menos doce muertos según el Ministerio de Sanidad hutí y un balance inicial distinto recogido por Reuters. Los hutíes acusan a Arabia Saudí; el Gobierno yemení acusa a un misil hutí. Ninguna versión ha sido verificada independientemente.",
+      "https://apnews.com/article/3e732799de30514f3e64668d156ed648"
+    ]
+  ],
+  "quiz": [
+    [
+      "¿Qué parte de la noticia de Taiz está verificada por fuentes independientes?",
+      [
+        "La autoría saudí",
+        "La autoría hutí",
+        "Que hubo una explosión letal, pero la autoría no está aclarada"
+      ],
+      2,
+      "Las fuentes coinciden en que hubo víctimas, pero no han podido probar qué actor lanzó el proyectil."
+    ],
+    [
+      "¿Qué modelos de Gemini menciona Google en sus nuevas salvaguardas?",
+      [
+        "Carbon y Neon",
+        "Helium y Titanium",
+        "Astra y Mythos"
+      ],
+      0,
+      "Google DeepMind dice que el despliegue comienza en Carbon y Neon."
+    ],
+    [
+      "¿Qué anunció Compromís durante la ronda con el rey?",
+      [
+        "Su voto contra Feijóo",
+        "Su entrada en el Gobierno",
+        "La retirada del Congreso"
+      ],
+      0,
+      "Àgueda Micó comunicó que Compromís votará contra la investidura de Feijóo."
+    ],
+    [
+      "¿Qué propuesta de Alcoy recibió 676 votos?",
+      [
+        "La Veu de la Festa",
+        "El pump track",
+        "Las rutas saludables"
+      ],
+      0,
+      "La Veu de la Festa obtuvo 676 votos y una dotación de 16.050,65 euros."
+    ]
+  ]
+}
