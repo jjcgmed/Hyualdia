@@ -1,0 +1,259 @@
+{
+  "fecha": "2026-12-29",
+  "hora": "08:00",
+  "articulos": [
+    {
+      "id": "ucrania-ataques-cortes-luz",
+      "tema": "Internacional",
+      "zona": "Europa",
+      "titulo": "Rusia mata a cuatro personas en Ucrania y deja nuevos cortes de luz antes de la tregua prevista",
+      "bajada": "Kiev denuncia una oleada de misiles y drones contra varias regiones; la ONU documenta evacuaciones y familias sin electricidad, calefacción ni agua.",
+      "cuerpo": {
+        "Lo confirmado": "Associated Press informa de cuatro muertos y nuevos apagones tras ataques rusos en varias regiones ucranianas. El Estado Mayor ucraniano advirtió de una posible oleada de hasta 70 misiles durante el periodo navideño.",
+        "La dimensión humanitaria": "La Oficina de Coordinación de Asuntos Humanitarios de la ONU señala que partes de siete regiones seguían sin electricidad y que más de 1.300 personas fueron evacuadas de Donetsk entre el 25 y el 27 de diciembre.",
+        "El límite de la información": "Las cifras militares y las atribuciones proceden de las partes enfrentadas; no hay verificación independiente de cada impacto. La llamada tregua prevista no impide valorar como hechos separados los ataques ya documentados.",
+        "Qué vigilar": "Importan el alcance real de la pausa, la reposición de servicios esenciales y si las conversaciones producen garantías verificables para la población civil."
+      },
+      "fuentes": [
+        [
+          "Associated Press",
+          "2026-12-29",
+          "https://apnews.com/article/3b830643ac825f3c5fafdb6bae79fd01"
+        ],
+        [
+          "OCHA",
+          "2026-12-28",
+          "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory"
+        ]
+      ]
+    },
+    {
+      "id": "rey-propone-feijoo",
+      "tema": "España",
+      "zona": "España",
+      "titulo": "El rey termina la ronda de consultas y previsiblemente propondrá a Feijóo",
+      "bajada": "PP y Vox suman la mayoría absoluta anunciada, mientras PSOE, Compromís y PNV anticipan su rechazo o advierten de la dependencia de la extrema derecha.",
+      "cuerpo": {
+        "El momento": "Felipe VI recibe este martes a Vox, PSOE y PP y comunicará después a la presidenta del Congreso el candidato. La información disponible antes del cierre apunta a Alberto Núñez Feijóo.",
+        "Los apoyos": "PP y Vox reúnen 186 escaños según RTVE, una mayoría absoluta si mantienen su compromiso. UPN confirmó su voto favorable; Coalición Canaria aún no fija posición.",
+        "Las negativas": "Compromís ya comunicó su no y alertó sobre las lenguas cooficiales. Los partidos de izquierdas y el PNV trasladaron al rey su preocupación por una entrada o dependencia de Vox.",
+        "Qué no está cerrado": "Un apoyo de investidura no equivale por sí solo a una coalición. PP y Vox siguen negociando programa y papel del partido de Santiago Abascal; la fecha del pleno aún debe fijarla la Cámara."
+      },
+      "fuentes": [
+        [
+          "El País",
+          "2026-12-29",
+          "https://elpais.com/espana/2026-12-29/ultima-hora-de-la-actualidad-politica-en-directo.html"
+        ],
+        [
+          "RTVE",
+          "2026-12-28",
+          "https://www.rtve.es/noticias/20261228/partidos-minoritarios-avisan-feijoo-no-daran-cheque-blanco-investidura-consultas-rey/17375686.shtml"
+        ],
+        [
+          "Casa de S. M. el Rey",
+          "2026-12-28",
+          "https://www.casareal.es/ES/Paginas/home.aspx"
+        ]
+      ]
+    },
+    {
+      "id": "alcoy-diez-proyectos-2027",
+      "tema": "Marilauri",
+      "zona": "Alcoy",
+      "titulo": "Alcoy llevará a ejecución diez proyectos de sus presupuestos participativos de 2027",
+      "bajada": "El asfaltado de Entenza, la reposición de árboles y un pump track se combinan con salud mental, rutas saludables, igualdad y memoria festera.",
+      "cuerpo": {
+        "La decisión": "El Ayuntamiento comunicó la selección de diez propuestas tras la votación ciudadana: tres de inversión y siete de gasto corriente, distribuidas entre diez departamentos.",
+        "Lo visible": "La lista incluye el asfaltado de la calle Entenza, la replantación de árboles secos o muertos y un pump track público y gratuito.",
+        "La parte social": "También contempla proyectos de salud mental y emocional, rutas saludables, actividades para mayores, primeros auxilios, igualdad, seguridad vial y memoria festera.",
+        "Marilauri · Seguimiento": "La selección no demuestra todavía la ejecución. Conviene comprobar durante 2027 los expedientes, contratos, calendario y grado de gasto de cada partida."
+      },
+      "fuentes": [
+        [
+          "Cadena SER Radio Alcoy",
+          "2026-12-28",
+          "https://cadenaser.com/comunitat-valenciana/2026/12/28/sociedad-radio-alcoy/"
+        ],
+        [
+          "Ayuntamiento de Alcoy",
+          "2026-12-28",
+          "https://www.alcoi.org/es/portal/lista_noticias_por_anyo.jsp?anyo=2026"
+        ]
+      ]
+    },
+    {
+      "id": "alcoy-tiempo-aemet",
+      "tema": "Marilauri",
+      "zona": "Alcoy y alrededores",
+      "titulo": "AEMET registra 7,6 °C de mínima en Alcoy y 13 km/h de racha máxima durante la madrugada",
+      "bajada": "La estación de la ciudad no acumulaba lluvia a primera hora; la previsión autonómica apunta a cielo poco nuboso y viento flojo.",
+      "cuerpo": {
+        "El dato observado": "AEMET actualizó a las 05:44 sus datos: Alcoy registraba 7,6 °C de mínima, 8,9 °C de máxima provisional, racha de 13 km/h y 0,0 mm de precipitación en el periodo mostrado.",
+        "La previsión": "La Generalitat prevé cielo poco nuboso, temperaturas con cambios ligeros y viento flojo de componente oeste, con variaciones en el interior norte de Castellón.",
+        "Cómo leerlo": "Es una observación de estación y una previsión de corto plazo, no una garantía para cada barrio o municipio de l'Alcoià y el Comtat. Para desplazamientos conviene revisar avisos oficiales."
+      },
+      "fuentes": [
+        [
+          "AEMET",
+          "2026-12-29",
+          "https://www.aemet.es/en/eltiempo/observacion/ultimosdatos?datos=img&f=pre_1824&k=val&w=2&x="
+        ],
+        [
+          "Generalitat Valenciana",
+          "2026-12-29",
+          "https://prevencionincendiosgva.es/"
+        ]
+      ]
+    },
+    {
+      "id": "hierro-dalian-caida-mayo",
+      "tema": "Chumo",
+      "zona": "Mercados mundiales",
+      "titulo": "El mineral de hierro de Dalian cae un 1,2 % por el riesgo de nuevos recortes de acero",
+      "bajada": "El contrato de mayo se situó en 618 yuanes por tonelada; carbón coquizable caro, pérdidas de las acerías y demanda invernal débil presionan los márgenes.",
+      "cuerpo": {
+        "El precio": "El futuro de mineral de hierro de mayo en Dalian bajó un 1,2 % hasta 618 yuanes por tonelada el martes 29, según el resumen de mercado que atribuye el dato a Reuters.",
+        "Por qué importa": "El encarecimiento del carbón coquizable eleva costes mientras llegan más cargamentos a los puertos y la demanda previa al Año Nuevo chino es débil. Las acerías podrían intensificar mantenimientos y recortes.",
+        "Chumo · Qué no significa": "Es un futuro chino, no una cotización al contado ni un precio aplicable automáticamente a una acería española. La señal relevante es de presión sobre márgenes y compras, no una predicción segura del precio anual."
+      },
+      "fuentes": [
+        [
+          "Longbridge, con fuentes Reuters",
+          "2026-12-29",
+          "https://longbridge.com/events/10001148"
+        ],
+        [
+          "Reuters",
+          "2026-12-08",
+          "https://www.reuters.com/business/energy/chinas-november-iron-ore-imports-post-an-annual-decline-third-month-2026-12-08/"
+        ]
+      ]
+    },
+    {
+      "id": "euroliga-espanoles-jornada20",
+      "tema": "Chumo",
+      "zona": "España y Europa",
+      "titulo": "La Euroliga cierra el año con cuatro equipos españoles en la jornada 20",
+      "bajada": "Baskonia recibe a Valencia Basket y Real Madrid a Dubai; Barcelona visita al Anadolu Efes el miércoles. Son horarios, no resultados.",
+      "cuerpo": {
+        "La agenda": "Baskonia-Valencia Basket se juega el martes a las 20:30 y Real Madrid-Dubai BC a las 21:00. El Barcelona visita al Anadolu Efes el miércoles a las 18:30.",
+        "La lectura deportiva": "El Valencia llega descrito como uno de los equipos en mejor forma del torneo; Baskonia busca continuidad y el Real Madrid cerrar el año con una victoria. El Barcelona arrastra balance negativo.",
+        "Chumo · Verificación": "Esta pieza informa de calendario y contexto previo. No presenta como resultado ningún partido aún no disputado; los horarios pueden cambiar y deben comprobarse en el canal oficial."
+      },
+      "fuentes": [
+        [
+          "LaLiga",
+          "2026-12-29",
+          "https://www.laliga.com/laliga-easports/resultados"
+        ],
+        [
+          "El País",
+          "2026-12-29",
+          "https://elpais.com/deportes/baloncesto/2026-12-29/jornada-20-de-la-euroliga-horarios-resultados-y-clasificacion.html"
+        ]
+      ]
+    },
+    {
+      "id": "pitipai-criptografia-gemini",
+      "tema": "PitipAI",
+      "zona": "Global",
+      "titulo": "Gemini incorpora salvaguardas para impedir usos de criptoanálisis que debiliten cifrados",
+      "bajada": "Google mantiene los usos defensivos y educativos y limita solicitudes muy específicas; el anuncio no aporta tasas de aciertos ni cambia por sí solo la disponibilidad geográfica.",
+      "cuerpo": {
+        "Qué anunció Google": "Google DeepMind dice que despliega salvaguardas en sus modelos Gemini Carbon y Neon para bloquear peticiones destinadas a romper esquemas criptográficos o debilitar sus supuestos matemáticos.",
+        "PitipAI · Uso práctico": "La restricción se dirige al objetivo y efecto de la petición, no a toda la enseñanza de criptografía. La auditoría defensiva, la revisión de bibliotecas y la migración a criptografía poscuántica siguen contempladas.",
+        "Lo que falta": "La empresa no publica en el anuncio una tasa de falsos positivos ni una evaluación independiente del filtro. El efecto puede variar según cuenta, modelo e interfaz.",
+        "Por qué importa": "La frontera entre auditar un protocolo y facilitar una explotación es operativa, no puramente temática; por eso será importante observar cómo documenta excepciones y apelaciones."
+      },
+      "fuentes": [
+        [
+          "Google DeepMind",
+          "2026-12-27",
+          "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        ],
+        [
+          "Reuters",
+          "2026-12-27",
+          "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/"
+        ]
+      ]
+    },
+    {
+      "id": "sudan-gedaref-rsf-frontera",
+      "tema": "Internacional",
+      "zona": "África oriental",
+      "titulo": "La ONU alerta de ofensivas y drones de las RSF en el estado sudanés de Gedaref",
+      "bajada": "El secretario general teme una regionalización del conflicto y reclama proteger a civiles e infraestructuras; no hay confirmación independiente de todos los ataques.",
+      "cuerpo": {
+        "La alerta": "La ONU expresó grave preocupación por informes de ofensivas terrestres transfronterizas y ataques con drones de las Fuerzas de Apoyo Rápido (RSF) contra lugares de Gedaref.",
+        "El riesgo regional": "El secretario general advirtió de que una extensión del conflicto sudanés tendría consecuencias devastadoras y amenazaría la estabilidad del Cuerno de África.",
+        "Límite": "La declaración diplomática confirma la preocupación y el llamamiento, no un balance independiente de daños o control territorial. Conviene no convertir acusaciones de las partes en hechos probados."
+      },
+      "fuentes": [
+        [
+          "Gulf Times, citando a Naciones Unidas",
+          "2026-12-29",
+          "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/29/main-20261229-1-1798492781.pdf?ts=1798492781#page=5"
+        ],
+        [
+          "OCHA",
+          "2026-12-28",
+          "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory"
+        ]
+      ]
+    }
+  ],
+  "conflictos": [
+    [
+      "ucranias",
+      "Bélico",
+      "Europa",
+      "Ataques rusos y cortes de electricidad",
+      "Rusia contra Ucrania",
+      4,
+      50.45,
+      30.52,
+      "Ucrania",
+      "2026-12-29",
+      "AP informa de cuatro muertos y nuevos apagones; OCHA documenta evacuaciones y servicios dañados.",
+      "https://apnews.com/article/3b830643ac825f3c5fafdb6bae79fd01"
+    ],
+    [
+      "sudan-gedaref",
+      "Bélico",
+      "África oriental",
+      "Ofensivas y drones en Gedaref",
+      "RSF y fuerzas sudanesas; dimensión transfronteriza",
+      null,
+      14.04,
+      35.38,
+      "Gedaref, Sudán",
+      "2026-12-29",
+      "La ONU alerta de ataques y riesgo de regionalización; el balance independiente sigue pendiente.",
+      "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory"
+    ]
+  ],
+  "quiz": [
+    [
+      "¿Qué partido comunicó su no a Feijóo durante la ronda de consultas?",
+      [
+        "Compromís",
+        "UPN",
+        "Vox"
+      ],
+      0,
+      "Compromís trasladó a Felipe VI que votará contra la investidura."
+    ],
+    [
+      "¿Qué mide el contrato citado de Dalian?",
+      [
+        "Mineral de hierro futuro",
+        "Precio del gas español",
+        "Acero al contado en Valencia"
+      ],
+      0,
+      "Es un futuro chino de mineral de hierro, no un precio al contado español."
+    ]
+  ]
+}
