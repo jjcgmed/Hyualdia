@@ -1,0 +1,207 @@
+{
+  "fecha": "2026-12-29",
+  "hora": "20:00",
+  "articulos": [
+    {
+      "id": "feijoo-candidato-investidura-enero",
+      "tema": "España",
+      "zona": "España",
+      "titulo": "El rey encarga a Feijóo formar Gobierno y el Congreso fija la investidura el 12 y 13 de enero",
+      "bajada": "Vox garantiza sus votos, pero aún no decide si entrará en el Ejecutivo; el PP aspira a cerrar un acuerdo de coalición.",
+      "cuerpo": {
+        "El hecho nuevo": "Felipe VI ha propuesto a Alberto Núñez Feijóo como candidato tras cerrar la ronda de consultas. La presidenta del Congreso ha convocado el debate de investidura para el 12 y 13 de enero.",
+        "La mayoría": "Vox ha confirmado que votará a favor, lo que da al PP la mayoría absoluta necesaria en primera votación si se mantiene el reparto parlamentario.",
+        "Lo que sigue abierto": "Santiago Abascal no ha concretado si Vox entrará en el Gobierno, apoyará desde fuera con un acuerdo de legislatura o limitará su apoyo a la investidura. Feijóo dice que prefiere una coalición.",
+        "Seguimiento de la mañana": "La pieza matinal hablaba de una propuesta previsible. Ya es un encargo formal y existe fecha de pleno; no es correcto presentar todavía como cerrado el programa ni la composición del Ejecutivo."
+      },
+      "fuentes": [
+        [
+          "RTVE",
+          "2026-12-29",
+          "https://www.rtve.es/noticias/20261229/ronda-consultas-rey-felipe-vi-directo-video-resumen/17376992.shtml"
+        ],
+        [
+          "El País",
+          "2026-12-29",
+          "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html"
+        ],
+        [
+          "Cadena SER",
+          "2026-12-29",
+          "https://cadenaser.com/actualidad/politica/?event_log=okdesc"
+        ]
+      ]
+    },
+    {
+      "id": "ucrania-intercambio-prisioneros-ataques",
+      "tema": "Internacional",
+      "zona": "Europa",
+      "titulo": "Rusia y Ucrania preparan otro canje de prisioneros mientras Kiev alerta de nuevos misiles",
+      "bajada": "AP informa de tres muertos en Zaporiyia y de una pausa de combates prevista desde el jueves; Polonia atribuye a Rusia un dron caído en su territorio.",
+      "cuerpo": {
+        "Lo confirmado": "Rusia y Ucrania preparan el intercambio de cientos de prisioneros esta semana. En Zaporiyia, autoridades regionales informaron de tres muertos y cuatro heridos por dos ataques rusos.",
+        "El calendario": "Tras una primera pausa navideña de 48 horas, están previstas nuevas pausas del jueves al 2 de enero y del 6 al 8 de enero. El anuncio de una tregua no elimina los ataques ocurridos antes de su comienzo.",
+        "La dimensión regional": "El primer ministro polaco Donald Tusk afirmó que sus servicios de inteligencia consideran ruso el dron que cayó en Polonia durante el fin de semana. Esa atribución es una declaración oficial, no una investigación internacional publicada.",
+        "Qué vigilar": "El tamaño real del canje, el cumplimiento de las pausas y la reparación de redes eléctricas serán indicadores más útiles que las promesas generales."
+      },
+      "fuentes": [
+        [
+          "Associated Press",
+          "2026-12-29",
+          "https://apnews.com/article/0623d819e8b66487020f87b498a89173"
+        ],
+        [
+          "OCHA",
+          "2026-12-28",
+          "https://www.unocha.org/news/todays-top-news-sudan-ukraine-yemen-occupied-palestinian-territory"
+        ]
+      ]
+    },
+    {
+      "id": "yemen-taiz-balance-28",
+      "tema": "Internacional",
+      "zona": "Oriente Próximo",
+      "titulo": "El balance del ataque a un mercado de Yemen sube a 28 muertos según el Ministerio hutí",
+      "bajada": "La autoría continúa disputada entre hutíes y Gobierno yemení; la actualización no resuelve si fue un bombardeo saudí o un misil lanzado desde tierra.",
+      "cuerpo": {
+        "La actualización": "El Ministerio de Sanidad controlado por los hutíes elevó a 28 el número de muertos por el ataque al mercado de Taiz. El balance es superior al de 12 fallecidos difundido el lunes por AP.",
+        "Las versiones": "Los hutíes atribuyen el impacto a Arabia Saudí. El Gobierno yemení sostiene que los hutíes lanzaron misiles y drones y que uno alcanzó el mercado. Ninguna parte ha presentado pruebas concluyentes.",
+        "Bajo la lupa": "El cambio de balance muestra por qué la edición anterior distinguía entre cifra inicial y cifra confirmada: los datos proceden de una autoridad de parte y pueden seguir revisándose.",
+        "Seguimiento": "Serían decisivos partes hospitalarios independientes, imágenes geolocalizadas y una investigación que determine el tipo de proyectil y su trayectoria."
+      },
+      "fuentes": [
+        [
+          "AP, republicada por WPXI",
+          "2026-12-29",
+          "https://cmg-cmg-tv-10080-prod.web.arc-cdn.net/news/world/10-year-old/6AO7OVT4EQ457P2WUWLMHSCW2I/"
+        ],
+        [
+          "Associated Press",
+          "2026-12-28",
+          "https://apnews.com/article/3e732799de30514f3e64668d156ed648"
+        ]
+      ]
+    },
+    {
+      "id": "alcoy-excelencia-turistica",
+      "tema": "Marilauri",
+      "zona": "Alcoy",
+      "titulo": "Alcoy obtiene la máxima categoría de excelencia turística de la Generalitat",
+      "bajada": "La ciudad pasa de municipio turístico de relevancia a municipio turístico de excelencia tras acreditar los requisitos del Estatuto del Municipio Turístico.",
+      "cuerpo": {
+        "La decisión": "El Ayuntamiento informa de que Alcoy ha obtenido la categoría de municipio turístico de excelencia, la máxima distinción prevista por la Generalitat Valenciana.",
+        "Qué acredita": "El cambio de categoría implica que la ciudad ha demostrado cumplir los requisitos y obligaciones establecidos en el Estatuto del Municipio Turístico.",
+        "Marilauri · Qué no significa": "La distinción no equivale por sí sola a más visitantes, empleo o financiación inmediata. Es un reconocimiento administrativo; habrá que comprobar qué convenios, servicios y recursos se derivan de él.",
+        "Seguimiento local": "La noticia se suma a la agenda municipal de presupuestos participativos publicada ayer. Conviene distinguir este reconocimiento de la ejecución efectiva de proyectos y de los datos turísticos anuales."
+      },
+      "fuentes": [
+        [
+          "Ayuntamiento de Alcoy",
+          "2026-12-29",
+          "https://www.alcoi.org/es/portal/elementos/jsp/noticias.jsp"
+        ]
+      ]
+    },
+    {
+      "id": "hierro-dalian-cierre-611",
+      "tema": "Chumo",
+      "zona": "Mercados mundiales",
+      "titulo": "El hierro de Dalian cierra en 611 yuanes, un 14,5 menos, con las acerías bajo presión",
+      "bajada": "El contrato principal I2705 terminó el martes por debajo de la referencia matinal; el carbón coquizable caro y la demanda invernal débil elevan el riesgo de recortes.",
+      "cuerpo": {
+        "El cierre": "El contrato principal de mineral de hierro I2705 en Dalian abrió en 622 yuanes por tonelada y cerró en 611, una caída diaria de 14,5 yuanes según Sxcoal.",
+        "La lectura de mercado": "El retroceso encaja con la presión descrita por Reuters: carbón coquizable caro, pérdidas de las acerías, más llegadas a puerto y demanda débil antes del Año Nuevo chino.",
+        "Chumo · Precisión": "Es un futuro negociado en la Bolsa de Materias Primas de Dalian; no es mineral al contado ni un precio aplicable directamente a España. La sesión cerrada sustituye a la referencia intradía de 618 yuanes publicada esta mañana.",
+        "Qué vigilar": "Importan los inventarios portuarios, las paradas de altos hornos y si la reposición previa al festival chino compensa la debilidad de la construcción."
+      },
+      "fuentes": [
+        [
+          "Sxcoal",
+          "2026-12-29",
+          "https://en.sxcoal.com/hub/news?coaltype=&type=8"
+        ],
+        [
+          "Reuters, resumen de mercado",
+          "2026-12-29",
+          "https://longbridge.com/events/10001148"
+        ]
+      ]
+    },
+    {
+      "id": "euroliga-jornada20-horarios",
+      "tema": "Chumo",
+      "zona": "España y Europa",
+      "titulo": "La jornada de Euroliga enfrenta a Baskonia con Valencia y al Real Madrid con Dubai",
+      "bajada": "Los partidos de esta noche son citas de calendario: todavía no deben presentarse como resultados. El Barcelona juega el miércoles en Estambul.",
+      "cuerpo": {
+        "Los partidos": "Baskonia recibe a Valencia Basket a las 20:30 y Real Madrid juega contra Dubai Basketball a las 21:00. Anadolu Efes-Barcelona está programado para el miércoles a las 18:30.",
+        "El contexto": "Valencia llega en mejor dinámica que Baskonia según la previa consultada; el Real Madrid intenta cerrar el año con una victoria y el Barcelona busca cortar una racha negativa.",
+        "Chumo · Distinción clave": "La pieza informa de horarios y contexto previo. No atribuye marcadores a partidos aún no finalizados; la portada deberá actualizar resultados solo cuando exista confirmación oficial."
+      },
+      "fuentes": [
+        [
+          "El País",
+          "2026-12-29",
+          "https://elpais.com/deportes/baloncesto/2026-12-29/jornada-20-de-la-euroliga-horarios-resultados-y-clasificacion.html"
+        ],
+        [
+          "AS",
+          "2026-12-29",
+          "https://as.com/resultados/"
+        ]
+      ]
+    }
+  ],
+  "conflictos": [
+    [
+      "ucrania-canjes",
+      "Bélico",
+      "Europa",
+      "Ataques y pausas de combate con canje de prisioneros",
+      "Rusia contra Ucrania",
+      3,
+      47.84,
+      35.14,
+      "Zaporiyia, Ucrania",
+      "2026-12-29",
+      "AP informa de tres muertos en ataques y de canjes y pausas previstos; el cumplimiento queda por verificar.",
+      "https://apnews.com/article/0623d819e8b66487020f87b498a89173"
+    ],
+    [
+      "yemen-taiz",
+      "Bélico",
+      "Oriente Próximo",
+      "Balance revisado del ataque al mercado de Taiz",
+      "Hutíes contra Gobierno yemení apoyado por Arabia Saudí",
+      28,
+      13.58,
+      44.02,
+      "Taiz, Yemen",
+      "2026-12-29",
+      "El Ministerio hutí eleva a 28 los muertos; la autoría sigue disputada y sin pruebas concluyentes.",
+      "https://cmg-cmg-tv-10080-prod.web.arc-cdn.net/news/world/10-year-old/6AO7OVT4EQ457P2WUWLMHSCW2I/"
+    ]
+  ],
+  "quiz": [
+    [
+      "¿Qué fecha tiene el debate de investidura de Feijóo?",
+      [
+        "12 y 13 de enero",
+        "2 y 3 de enero",
+        "20 y 21 de diciembre"
+      ],
+      0,
+      "La presidenta del Congreso ha convocado el pleno los días 12 y 13 de enero."
+    ],
+    [
+      "¿Qué representa el precio de 611 yuanes citado?",
+      [
+        "Un futuro de hierro en Dalian",
+        "Acero al contado en Valencia",
+        "Un índice de salarios"
+      ],
+      0,
+      "Es el cierre del contrato principal I2705 en la Bolsa de Materias Primas de Dalian."
+    ]
+  ]
+}
