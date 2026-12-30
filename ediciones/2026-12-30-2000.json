@@ -1,0 +1,193 @@
+{
+  "fecha": "2026-12-30",
+  "hora": "20:00",
+  "articulos": [
+    {
+      "id": "ipc-diciembre-35-por-ciento",
+      "tema": "Economía y dinero",
+      "zona": "España",
+      "titulo": "La inflación baja al 3,5 % en diciembre, cinco décimas menos que en noviembre",
+      "bajada": "El avance del INE atribuye la moderación sobre todo a carburantes; la subyacente se mantiene en el 2,6 % y el dato aún es provisional.",
+      "cuerpo": {
+        "El dato": "El indicador adelantado del IPC sitúa la inflación anual de diciembre en el 3,5 %, frente al 4,0 % de noviembre. El IPCA adelantado queda en el 3,4 %.",
+        "Qué la mueve": "El INE señala que los combustibles y lubricantes bajaron más que en diciembre de 2025. Los paquetes turísticos también subieron menos que un año antes.",
+        "La lectura para los hogares": "La moderación reduce la presión interanual sobre compras, contratos y pensiones, pero no significa que los precios bajen: aumentan más despacio que hace un año.",
+        "Límite": "Es un avance; la cifra definitiva puede cambiar. La inflación subyacente, que excluye alimentos no elaborados y energía, permanece en el 2,6 %."
+      },
+      "fuentes": [
+        [
+          "INE",
+          "2026-12-30",
+          "https://www.ine.es/dyngs/Prensa/es/adIPC1226.htm"
+        ],
+        [
+          "INE, nota de prensa",
+          "2026-12-30",
+          "https://www.ine.es/prensa/prensa.htm"
+        ]
+      ]
+    },
+    {
+      "id": "ucrania-16-muertos-antes-tregua",
+      "tema": "Internacional",
+      "zona": "Europa",
+      "titulo": "Al menos 16 personas mueren en ataques ruso-ucranios antes de la tregua de Año Nuevo",
+      "bajada": "Seis civiles murieron en una oleada rusa y otra decena en un bombardeo ucranio, según los balances recogidos por El País; la pausa de 48 horas empieza el 31 de diciembre.",
+      "cuerpo": {
+        "Lo ocurrido": "El País informa de al menos seis civiles muertos por ataques rusos y otra decena por un bombardeo ucranio horas antes del alto el fuego anunciado.",
+        "El contexto": "La pausa de 48 horas está prevista para el 31 de diciembre y el 1 de enero. El nuevo balance muestra que el anuncio del canje de prisioneros no ha detenido las operaciones previas.",
+        "Bajo la lupa": "Las cifras iniciales proceden de autoridades regionales y de las partes enfrentadas; deben contrastarse con informes posteriores e independientes.",
+        "Seguimiento": "La prueba será si se cumple la pausa, se completa el canje de 1.400 prisioneros anunciado por Reuters y se mantienen los servicios esenciales."
+      },
+      "fuentes": [
+        [
+          "El País",
+          "2026-12-30",
+          "https://elpais.com/internacional/2026-12-30/varios-muertos-en-un-intercambio-de-ataques-rusos-y-ucranios-horas-antes-del-inicio-de-la-tregua.html"
+        ],
+        [
+          "Reuters",
+          "2026-12-29",
+          "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/"
+        ]
+      ]
+    },
+    {
+      "id": "cuba-conversaciones-tras-ataque",
+      "tema": "Internacional",
+      "zona": "Caribe",
+      "titulo": "Trump asegura que hay conversaciones con Cuba mientras La Habana rechaza rendirse tras el ataque",
+      "bajada": "Washington habla de contactos sin identificar a los interlocutores; Cuba denuncia presión militar y China advierte de que el uso de la fuerza abre una etapa peligrosa.",
+      "cuerpo": {
+        "El nuevo giro": "Donald Trump afirmó que el secretario de Estado, Marco Rubio, mantiene conversaciones con interlocutores cubanos y las calificó de muy buenas, sin identificar a las personas ni publicar un acuerdo.",
+        "La posición cubana": "Miguel Díaz-Canel dijo que Cuba no se plegará ni se rendirá ante Estados Unidos. La Habana sigue negando que dispusiera de un programa ofensivo de drones o misiles.",
+        "La dimensión internacional": "China condenó de nuevo los ataques y advirtió contra el abuso de la fuerza. La Unión Europea mantiene una respuesta prudente y pide respeto al derecho internacional.",
+        "Mapamundi · Qué no está resuelto": "No hay confirmación independiente de un canal estable, de concesiones cubanas ni de que hayan terminado las amenazas de nuevos ataques."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2026-12-30",
+          "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-2026-12-30/"
+        ],
+        [
+          "Euronews",
+          "2026-12-30",
+          "https://es.euronews.com/2026/12/30/euronews-hoy-las-noticias-del-miercoles-30-de-diciembre-de-2026-trump-celebra-las-conversa"
+        ],
+        [
+          "Associated Press",
+          "2026-12-29",
+          "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1"
+        ]
+      ]
+    },
+    {
+      "id": "alcoy-festany-sant-silvestre",
+      "tema": "Marilauri",
+      "zona": "Alcoy",
+      "titulo": "Alcoy prepara el FestAny y la XX Sant Silvestre para este jueves 31",
+      "bajada": "Habrá actividades familiares desde las 11:00, fiesta nocturna y cinco carreras infantiles; la carrera adulta sale a las 18:00 y habrá cortes de tráfico.",
+      "cuerpo": {
+        "La agenda": "El FestAny se celebrará el 31 de diciembre en la plaça d'Espanya con magia, precampanadas, música, food trucks y una fiesta nocturna hasta las 02:00.",
+        "La carrera": "La XX Sant Silvestre Alcoyana tendrá cinco pruebas infantiles desde las 10:00 y una carrera popular adulta de seis kilómetros a las 18:00, con salida y llegada en la plaça de Ramon i Cajal.",
+        "Marilauri · Información útil": "La plaça d'Espanya estará cortada desde las 09:00 del jueves hasta las 02:00 del viernes. La carrera provocará cortes intermitentes entre las 18:00 y las 19:00; conviene usar itinerarios alternativos.",
+        "Fuentes y límites": "El programa procede del Ayuntamiento y la agenda municipal. Los horarios pueden sufrir ajustes por organización o seguridad."
+      },
+      "fuentes": [
+        [
+          "Ayuntamiento de Alcoy",
+          "2026-12-30",
+          "https://www.alcoi.org/es/portal/noticias2026/noticia_0567.html"
+        ],
+        [
+          "Cadena SER Radio Alcoy",
+          "2026-12-30",
+          "https://cadenaser.com/comunitat-valenciana/2026/12/30/alcoy-celebrara-el-festany-y-la-xx-sant-silvestre-con-actividades-para-toda-la-familia-y-una-fiesta-de-fin-de-ano-para-el-publico-mas-joven-radio-alcoy/"
+        ],
+        [
+          "Agenda municipal de Alcoy",
+          "2026-12-30",
+          "https://www.alcoi.org/ca/ayuntamiento/agenda.html?calDay=2&calMonth=11&calView=1&calYear=2026"
+        ]
+      ]
+    },
+    {
+      "id": "gripe-comunitat-pico-enero",
+      "tema": "Ciencia y medicina",
+      "zona": "Comunitat Valenciana",
+      "titulo": "La gripe sube un 109 % en una semana en la Comunitat Valenciana y el pico se espera en enero",
+      "bajada": "La incidencia global respiratoria sigue en nivel epidémico bajo, pero los ingresos graves aumentan un 37 %; Sanitat insiste en vacunación y mascarilla en centros sanitarios.",
+      "cuerpo": {
+        "Los datos": "El último boletín de SiVIRA sitúa la gripe en 156,3 casos por 100.000 habitantes, frente a 74,8 la semana anterior. Los ingresos por infecciones respiratorias graves subieron de 13,7 a 17,8 por 100.000.",
+        "El matiz": "La incidencia global de infecciones respiratorias descendió un 4,35 % hasta 883 casos por 100.000 y la Comunitat permanece en nivel epidémico bajo. Covid y VRS bajan en el mismo boletín.",
+        "Qué se espera": "El investigador Salvador Peiró, de Fisabio, prevé el pico de infecciones durante la primera quincena de enero, en línea con el patrón habitual de invierno.",
+        "Qué hacer": "Sanitat insiste en la vacunación y ha recomendado mascarillas en instalaciones sanitarias. Es información poblacional, no una valoración clínica individual."
+      },
+      "fuentes": [
+        [
+          "Cadena SER Comunidad Valenciana",
+          "2026-12-30",
+          "https://cadenaser.com/comunitat-valenciana/2026/12/30/el-pico-de-infecciones-respiratorias-llegara-a-la-comunitat-valenciana-durante-la-primera-quincena-de-enero-radio-valencia/"
+        ],
+        [
+          "Conselleria de Sanitat, citado por SER",
+          "2026-12-29",
+          "https://cadenaser.com/comunitat-valenciana/2026/12/29/los-casos-de-gripe-crecen-un-109-en-la-ultima-semana-y-los-ingresos-hospitalarios-por-virus-respiratorios-un-3704-radio-valencia/"
+        ]
+      ]
+    }
+  ],
+  "conflictos": [
+    [
+      "cuba-dialogo",
+      "Diplomático",
+      "Caribe",
+      "Conversaciones tras ataques estadounidenses",
+      "Estados Unidos contra Cuba",
+      null,
+      23.11,
+      -82.37,
+      "La Habana, Cuba",
+      "2026-12-30",
+      "Trump habla de contactos sin acuerdo público; Cuba rechaza rendirse y China condena el uso de la fuerza.",
+      "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-2026-12-30/"
+    ],
+    [
+      "ucrania-tregua",
+      "Bélico",
+      "Europa",
+      "Ataques mortales antes de la tregua de Año Nuevo",
+      "Rusia contra Ucrania",
+      16,
+      50.45,
+      30.52,
+      "Ucrania",
+      "2026-12-30",
+      "Medios informan de al menos 16 muertos antes de una pausa anunciada para el 31 de diciembre y el 1 de enero.",
+      "https://elpais.com/internacional/2026-12-30/varios-muertos-en-un-intercambio-de-ataques-rusos-y-ucranios-horas-antes-del-inicio-de-la-tregua.html"
+    ]
+  ],
+  "quiz": [
+    [
+      "¿Cuál fue la inflación anual adelantada de diciembre?",
+      [
+        "3,5 %",
+        "2,6 %",
+        "4,0 %"
+      ],
+      0,
+      "El INE sitúa el IPC adelantado en el 3,5 %; la subyacente es el 2,6 %."
+    ],
+    [
+      "¿A qué hora empieza la carrera adulta de la Sant Silvestre de Alcoy?",
+      [
+        "18:00",
+        "10:00",
+        "23:30"
+      ],
+      0,
+      "La prueba adulta está prevista a las 18:00 del 31 de diciembre."
+    ]
+  ]
+}
