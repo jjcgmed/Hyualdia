@@ -1,0 +1,258 @@
+{
+  "fecha": "2026-12-30",
+  "hora": "08:00",
+  "articulos": [
+    {
+      "id": "cuba-ataque-consejo-seguridad",
+      "tema": "Internacional",
+      "zona": "Caribe",
+      "titulo": "La ONU pide contención tras los ataques de EE. UU. contra instalaciones militares cubanas",
+      "bajada": "El Consejo de Seguridad debatió la operación sin adoptar medidas; Washington la justifica por un supuesto programa de misiles y drones que no ha demostrado públicamente.",
+      "cuerpo": {
+        "Lo confirmado": "Estados Unidos lanzó el lunes ataques aéreos contra un astillero naval de La Habana. El Gobierno estadounidense afirma que allí había un programa de misiles y drones que suponía una amenaza directa; Cuba lo niega.",
+        "La respuesta internacional": "El secretario general de la ONU pidió contención, diálogo y respeto a la Carta de Naciones Unidas. Varios miembros del Consejo calificaron la acción de contraria al derecho internacional, pero no hubo una decisión vinculante.",
+        "Bajo la lupa": "La justificación militar estadounidense no está respaldada por pruebas públicas independientes. La operación es la escalada más grave entre ambos países desde la invasión de Bahía de Cochinos de 1961.",
+        "Qué vigilar": "Importan la existencia de nuevos ataques, el alcance de las sanciones y si Washington y La Habana abren un canal verificable que evite una extensión regional."
+      },
+      "fuentes": [
+        [
+          "Associated Press",
+          "2026-12-29",
+          "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1"
+        ],
+        [
+          "Reuters",
+          "2026-12-29",
+          "https://uk.marketscreener.com/news/un-chief-calls-for-restraint-at-security-council-meeting-on-cuba-strikes-ce7959d8da8ef72d"
+        ],
+        [
+          "Naciones Unidas",
+          "2026-12-29",
+          "https://transcripts.un.org/en/sc/10314"
+        ]
+      ]
+    },
+    {
+      "id": "canje-ucrania-1400-prisioneros",
+      "tema": "Internacional",
+      "zona": "Europa",
+      "titulo": "Rusia y Ucrania anuncian un canje de 1.400 prisioneros entre hoy y mañana",
+      "bajada": "El intercambio sería la última fase de un canje de 3.400 personas; ambos países también prevén pausas de 48 horas alrededor de Año Nuevo y Navidad ortodoxa.",
+      "cuerpo": {
+        "El anuncio": "El negociador ruso Vladímir Medinski anunció que Rusia y Ucrania intercambiarán 1.400 prisioneros entre el 30 y el 31 de diciembre, como tramo final de un canje total de 3.400 personas.",
+        "Lo que sí cambia": "Es uno de los pocos resultados concretos de los esfuerzos de paz impulsados por Estados Unidos. Las partes siguen alejadas sobre territorio y condiciones políticas.",
+        "La tregua": "Rusia y Ucrania prevén pausas de 48 horas durante Año Nuevo y el 7 de enero. El anuncio debe comprobarse con partes independientes y no equivale a un alto el fuego permanente.",
+        "Mapamundi · Seguimiento": "El indicador verificable será el número de personas efectivamente entregadas y si las pausas reducen ataques contra civiles e infraestructuras."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2026-12-29",
+          "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/"
+        ],
+        [
+          "Associated Press",
+          "2026-12-29",
+          "https://apnews.com/article/0623d819e8b66487020f87b498a89173"
+        ]
+      ]
+    },
+    {
+      "id": "anthropic-claude-umber-finch",
+      "tema": "PitipAI",
+      "zona": "Global",
+      "titulo": "Anthropic retira un módulo oculto que inspeccionaba dispositivos de algunos usuarios de Claude",
+      "bajada": "La empresa dice que era una prueba antifraude en menos del 10 % de cuentas personales, que no leyó chats y que borrará los datos; recomienda actualizar la aplicación.",
+      "cuerpo": {
+        "Qué ocurrió": "Anthropic reconoció y retiró el módulo Umber Finch de Claude Desktop después de que investigadores externos detectaran consultas nativas sobre hardware, identificadores, seguridad y configuración de red.",
+        "A quién afectó": "La empresa afirma que la prueba funcionó del 15 al 27 de diciembre en menos del 10 % de las cuentas Free, Pro, Max y Ultra; no se aplicó a Team ni Enterprise.",
+        "Qué dice Anthropic": "La compañía sostiene que no leyó chats, documentos ni texto escrito y que está eliminando la información recogida. También ha desactivado código similar en sus aplicaciones móviles.",
+        "PitipAI · Qué hacer": "Actualizar Claude Desktop a la versión más reciente reduce el riesgo de conservar el módulo inactivo. El caso muestra por qué las funciones antifraude deben documentarse y limitarse técnicamente antes de desplegarse."
+      },
+      "fuentes": [
+        [
+          "The Verge",
+          "2026-12-30",
+          "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        ],
+        [
+          "BleepingComputer",
+          "2026-12-29",
+          "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+        ],
+        [
+          "Anthropic",
+          "2026-12-30",
+          "https://www.anthropic.com/news"
+        ]
+      ]
+    },
+    {
+      "id": "alcoy-huertos-sociales",
+      "tema": "Marilauri",
+      "zona": "Alcoy",
+      "titulo": "Alcoy abre hasta el 15 de enero la solicitud para sus huertos sociales ecológicos",
+      "bajada": "Las parcelas se adjudicarán por sorteo y tendrán autorizaciones de uso de cuatro años; el Ayuntamiento mantiene el plazo abierto para las plazas disponibles.",
+      "cuerpo": {
+        "El plazo": "El Ayuntamiento mantiene abierta hasta el 15 de enero la solicitud para optar a las parcelas disponibles de los huertos sociales ecológicos municipales.",
+        "Cómo se adjudican": "La adjudicación se realizará mediante sorteo y las autorizaciones de uso tendrán una duración de cuatro años.",
+        "Marilauri · Lo práctico": "La convocatoria es una oportunidad concreta para residentes interesados en horticultura urbana, pero la noticia no detalla aquí el número de parcelas ni los requisitos completos. Conviene consultar las bases municipales antes de presentar la solicitud.",
+        "Seguimiento": "La agenda local deberá comprobar el cierre del plazo, el sorteo y la publicación de las personas adjudicatarias, respetando la privacidad."
+      },
+      "fuentes": [
+        [
+          "Ayuntamiento de Alcoy",
+          "2026-12-29",
+          "https://www.alcoi.org/es/portal/lista_noticias_por_anyo.jsp?anyo=2026"
+        ]
+      ]
+    },
+    {
+      "id": "alicante-bomberos-minimos-navidad",
+      "tema": "Marilauri",
+      "zona": "Alicante",
+      "titulo": "CCOO denuncia seis bomberos menos de los mínimos operativos durante Navidad en Alicante",
+      "bajada": "El sindicato habla de un déficit estructural de 27 plazas y de episodios de riesgo; son afirmaciones sindicales que requieren respuesta y datos oficiales del Ayuntamiento.",
+      "cuerpo": {
+        "La denuncia": "CCOO afirma que el servicio municipal de bomberos de Alicante trabaja estas Navidades con seis efectivos menos de los mínimos operativos establecidos.",
+        "El contexto": "El sindicato cifra en 27 las plazas que faltarían y asegura que la falta de dotación se repite desde hace años, con tres episodios de especial riesgo.",
+        "Límite": "La información disponible recoge la posición sindical, no una auditoría independiente ni la respuesta municipal. No permite concluir por sí sola que la ciudadanía esté desprotegida en cada turno.",
+        "Marilauri · Qué comprobar": "Serían relevantes los cuadrantes oficiales, los mínimos normativos, las incidencias registradas y las medidas adoptadas por el Ayuntamiento."
+      },
+      "fuentes": [
+        [
+          "Cadena SER Alicante",
+          "2026-12-29",
+          "https://cadenaser.com/comunitat-valenciana/2026/12/29/ccoo-alerta-del-riesgo-para-la-seguridad-en-alicante-por-la-falta-de-bomberos-en-los-turnos-de-navidad-radio-alicante/"
+        ]
+      ]
+    },
+    {
+      "id": "euroliga-resultados-espanoles",
+      "tema": "Chumo",
+      "zona": "España y Europa",
+      "titulo": "Valencia gana a Baskonia y Dubai vence al Real Madrid en la Euroliga",
+      "bajada": "Valencia se impuso 105-93 en Vitoria; Dubai ganó 102-88 en Madrid. El Barcelona juega este miércoles ante Anadolu Efes.",
+      "cuerpo": {
+        "Los resultados": "Valencia Basket venció 105-93 a Baskonia y Dubai Basketball derrotó 102-88 al Real Madrid en la jornada 20. Son marcadores finales publicados tras los partidos.",
+        "La lectura": "Valencia mantuvo el control desde una primera mitad muy eficaz. Dubai dominó al Madrid desde el primer cuarto y confirmó su buen momento.",
+        "Chumo · Distinción": "La previa de anoche se actualiza con resultados confirmados. El Barcelona aún no ha jugado su partido contra Anadolu Efes, previsto para este miércoles.",
+        "Qué vigilar": "El interés español se concentra ahora en el rendimiento del Barcelona y en cómo quedan las posiciones de los cuatro equipos nacionales."
+      },
+      "fuentes": [
+        [
+          "AS",
+          "2026-12-29",
+          "https://as.com/baloncesto/euroliga/resultados-euroliga-jornada-20-horarios-tv-partidos-y-clasificacion-f202612-n/"
+        ],
+        [
+          "EuroLeague Basketball",
+          "2026-12-29",
+          "https://www.euroleaguebasketball.com/en/games/euroleague"
+        ],
+        [
+          "Gigantes del Basket",
+          "2026-12-29",
+          "https://www.gigantes.com/euroliga/que-ha-pasado-en-la-euroliga-valencia-basket-vence-en-el-buesa-arena-y-dubai-basketball-supera-al-real-madrid/"
+        ]
+      ]
+    },
+    {
+      "id": "hierro-dalian-presion-acerias",
+      "tema": "Chumo",
+      "zona": "Mercados mundiales",
+      "titulo": "El hierro de Dalian cierra en 611 yuanes y aumenta la presión sobre las acerías chinas",
+      "bajada": "El contrato principal perdió 14,5 yuanes en la sesión; el dato es un futuro chino y refleja riesgo de recortes, no un precio español al contado.",
+      "cuerpo": {
+        "El cierre": "El contrato principal I2705 de mineral de hierro en Dalian abrió en 622 yuanes por tonelada y cerró en 611, una caída diaria de 14,5 yuanes.",
+        "Qué lo explica": "El mercado combina carbón coquizable caro, pérdidas de las acerías, más llegadas a puertos y demanda estacional débil antes del Año Nuevo chino.",
+        "Chumo · Precisión": "Es un futuro negociado en Dalian, no una cotización al contado ni un precio aplicable directamente a España. La señal es de presión sobre márgenes y compras.",
+        "Qué vigilar": "Inventarios portuarios, producción de arrabio y reposición previa al festival chino ayudarán a distinguir un ajuste temporal de un deterioro más persistente."
+      },
+      "fuentes": [
+        [
+          "Sxcoal",
+          "2026-12-29",
+          "https://en.sxcoal.com/hub/news?coaltype=&type=8"
+        ],
+        [
+          "Longbridge, con fuentes Reuters",
+          "2026-12-29",
+          "https://longbridge.com/events/10001148"
+        ]
+      ]
+    },
+    {
+      "id": "ipc-diciembre-agenda-ine",
+      "tema": "Economía y dinero",
+      "zona": "España",
+      "titulo": "El INE publica hoy el avance del IPC de diciembre: será la referencia para alquileres y pensiones",
+      "bajada": "A las 09:00 se conocerá el dato adelantado; todavía no hay cifra y no debe confundirse con el IPC definitivo de enero.",
+      "cuerpo": {
+        "La cita": "El calendario oficial del INE sitúa para este miércoles 30 de diciembre la publicación del avance del IPC de diciembre de 2026.",
+        "Qué mide": "Será una estimación adelantada de la evolución de precios, no el dato definitivo. El cierre anual permitirá valorar la presión sobre hogares, contratos y decisiones del BCE.",
+        "Lo que no sabemos aún": "A las 08:00 no existe una cifra oficial publicada. Las previsiones de analistas no sustituyen al dato del INE y no se incorporan como hecho.",
+        "La cifra del día · Pendiente": "La edición vespertina podrá añadir el porcentaje interanual y mensual cuando el INE lo publique y se compruebe el comunicado original."
+      },
+      "fuentes": [
+        [
+          "INE, calendario oficial",
+          "2026-12-30",
+          "https://www.ine.es/dynt3/Calendario/es/calenHTML.htm?q=2026"
+        ]
+      ]
+    }
+  ],
+  "conflictos": [
+    [
+      "cuba-habana",
+      "Bélico",
+      "Caribe",
+      "Ataques de EE. UU. contra instalaciones militares cubanas",
+      "Estados Unidos contra Cuba",
+      null,
+      23.11,
+      -82.37,
+      "La Habana, Cuba",
+      "2026-12-28",
+      "La ONU pidió contención tras los ataques; Washington alega una amenaza no probada públicamente y Cuba la niega.",
+      "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1"
+    ],
+    [
+      "ucrania-canjes-1400",
+      "Bélico",
+      "Europa",
+      "Canje masivo de prisioneros y pausas de combate anunciadas",
+      "Rusia contra Ucrania",
+      1400,
+      50.45,
+      30.52,
+      "Ucrania",
+      "2026-12-30",
+      "Reuters informa de un intercambio anunciado para el 30-31 de diciembre; aún debe verificarse su ejecución.",
+      "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/"
+    ]
+  ],
+  "quiz": [
+    [
+      "¿Qué medida anunció Anthropic tras retirar Umber Finch?",
+      [
+        "Borrar los datos recogidos",
+        "Cobrar por actualizar",
+        "Cerrar todas las cuentas"
+      ],
+      0,
+      "Anthropic dice que eliminará la información del test."
+    ],
+    [
+      "¿Qué equipo ganó al Real Madrid en Euroliga?",
+      [
+        "Dubai Basketball",
+        "Valencia Basket",
+        "Baskonia"
+      ],
+      0,
+      "Dubai Basketball ganó 102-88 en Madrid."
+    ]
+  ]
+}
