@@ -1,0 +1,258 @@
+{
+  "fecha": "2026-12-31",
+  "hora": "08:00",
+  "articulos": [
+    {
+      "id": "ucrania-tregua-ano-nuevo-en-vigor",
+      "tema": "Internacional",
+      "zona": "Europa",
+      "titulo": "Entra en vigor la tregua de Año Nuevo entre Rusia y Ucrania tras un canje de prisioneros",
+      "bajada": "La pausa de 48 horas comenzó mientras ambos gobiernos se acusan de ataques previos; hubo un intercambio de 350 prisioneros por bando.",
+      "cuerpo": {
+        "Hecho": "La tregua empezó en la noche del miércoles y está prevista hasta el 2 de enero. El canje se realizó en Bielorrusia con mediación de Estados Unidos y Emiratos.",
+        "Contexto": "La pausa es temporal y no resuelve las disputas territoriales. En las horas anteriores hubo ataques que afectaron a la red eléctrica ucraniana.",
+        "Seguimiento": "Reuters informa de que se estudia otro canje de 500 por bando a comienzos de enero.",
+        "Mapa mundi": "Rusia contra Ucrania; Estados Unidos y Emiratos actúan como facilitadores."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2026-12-31",
+          "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/"
+        ],
+        [
+          "Associated Press",
+          "2026-12-30",
+          "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116"
+        ]
+      ]
+    },
+    {
+      "id": "petroleo-riesgo-iran-huties",
+      "tema": "Economía y dinero",
+      "zona": "Oriente Medio",
+      "titulo": "El petróleo sube casi un 4 % ante nuevas amenazas en el eje Irán-Hutíes-Arabia Saudí",
+      "bajada": "El Brent llegó a subir un 3,7 % tras informaciones sobre posibles ataques estadounidenses contra Irán y nuevas acciones hutíes.",
+      "cuerpo": {
+        "Movimiento": "Reuters registró subidas del 3,7 % en Brent y del 3,8 % en WTI.",
+        "Por qué importa": "El mercado añade una prima de riesgo por Ormuz y el mar Rojo.",
+        "Límite": "Trump aún no ha tomado una decisión final sobre una nueva ofensiva.",
+        "Mapa mundi": "Estados Unidos e Israel frente a Irán; hutíes frente a Arabia Saudí."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2026-12-31",
+          "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+        ]
+      ]
+    },
+    {
+      "id": "google-gemini-anthropic-ciberespionaje",
+      "tema": "PitipAI",
+      "zona": "Mundo",
+      "titulo": "Google confirma el robo de código de Gemini y Anthropic detecta intentos similares",
+      "bajada": "Un atacante accedió durante Navidad a un entorno de pruebas de Google; no consta acceso a datos de clientes y Anthropic bloqueó intrusiones parecidas.",
+      "cuerpo": {
+        "Confirmado": "Google comunicó que se sustrajo código de Gemini 4 Hydrogen y Gemini 4 Carbon.",
+        "Qué no consta": "No hay indicios públicos de acceso a datos de clientes, entrenamiento o pesos de modelos.",
+        "Dimensión": "Reuters informa de intentos semejantes contra Anthropic.",
+        "PitipAI": "El episodio refuerza la necesidad de controles de credenciales y segmentación."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2026-12-30",
+          "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-2026-12-30/"
+        ],
+        [
+          "Google Security Blog",
+          "2026-12-29",
+          "https://blog.google/technology/safety-security/"
+        ]
+      ]
+    },
+    {
+      "id": "mercados-globales-cierre-2026",
+      "tema": "Economía y dinero",
+      "zona": "Mundo",
+      "titulo": "Las bolsas terminan 2026 con cautela y el dólar encadena su mayor avance anual en más de una década",
+      "bajada": "Reuters describe una última sesión irregular: el entusiasmo por la IA pierde fuerza y el dólar se encamina a ganar cerca del 9 %.",
+      "cuerpo": {
+        "Foto": "El MSCI Asia-Pacífico cedía alrededor del 0,1 % en la última sesión.",
+        "IA": "Los inversores cuestionan el gasto financiado con deuda y el coste de los centros de datos.",
+        "Divisas": "El índice dólar alcanzó máximos de 22 meses.",
+        "Precaución": "Son datos de una sesión con poca liquidez; no son una predicción para 2027."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2026-12-31",
+          "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/"
+        ]
+      ]
+    },
+    {
+      "id": "hierro-dalian-minimo-cuatro-anos",
+      "tema": "Chumo",
+      "zona": "Asia",
+      "titulo": "El mineral de hierro de Dalian toca su nivel más bajo en cuatro años",
+      "bajada": "Los futuros del 29 de diciembre cayeron hasta 602 yuanes por tonelada ante la preocupación por la producción de acero china.",
+      "cuerpo": {
+        "Dato": "Los futuros bajaron un 1,55 % hasta 602 yuanes por tonelada.",
+        "Causa": "Más minas de carbón coquizable suspendieron actividad y las acerías redujeron consumo.",
+        "Lectura": "La presión combina oferta de carbón, menor producción y demanda estacional.",
+        "Chumo": "El precio de referencia del 62 % en Singapur también descendió a 88,12 dólares."
+      },
+      "fuentes": [
+        [
+          "Gate News, con datos de Mysteel",
+          "2026-12-30",
+          "https://www.gate.com/es/news/detail/dalian-iron-ore-futures-hit-4-year-low-on-december-29-down-155-amid-steel-26568897"
+        ],
+        [
+          "Trading Economics",
+          "2026-12-30",
+          "https://es.tradingeconomics.com/commodity/iron-ore"
+        ]
+      ]
+    },
+    {
+      "id": "aemet-nochevieja-fria-temporal",
+      "tema": "España",
+      "zona": "España",
+      "titulo": "AEMET prevé una Nochevieja fría, con temporal marítimo en el norte",
+      "bajada": "La entrada de aire polar deja avisos costeros, olas de hasta 6–8 metros y nevadas débiles por encima de 1.000–1.200 metros.",
+      "cuerpo": {
+        "Predicción": "Lluvias en Galicia y el Cantábrico, con posible extensión a Pirineos y sierras del sureste.",
+        "Riesgos": "Rachas muy fuertes en el litoral cantábrico y sierras prelitorales de Castellón y Tarragona.",
+        "Noche": "En la mayor parte del país se esperan campanadas sin lluvia, pero con ambiente frío.",
+        "Comprobación": "Los avisos pueden cambiar durante el día."
+      },
+      "fuentes": [
+        [
+          "AEMET",
+          "2026-12-31",
+          "https://www.aemet.es/es/eltiempo/prediccion/avisos/"
+        ],
+        [
+          "AEMET",
+          "2026-12-31",
+          "https://www.aemet.es/es/eltiempo/prediccion/espana?w=5"
+        ]
+      ]
+    },
+    {
+      "id": "alcoy-agenda-hoy-festany",
+      "tema": "Marilauri",
+      "zona": "Alcoy",
+      "titulo": "Alcoy celebra hoy el FestAny y la XX Sant Silvestre con cortes en el centro",
+      "bajada": "Las carreras infantiles empiezan a las 10:00, el FestAny a las 11:00 y la prueba adulta a las 18:00; la plaça d’Espanya estará cerrada desde las 09:00.",
+      "cuerpo": {
+        "Horarios": "La agenda municipal sitúa las carreras infantiles a las 10:00, el FestAny a las 11:00 y la carrera adulta a las 18:00.",
+        "Movilidad": "La plaça d’Espanya permanecerá cortada hasta las 02:00 del 1 de enero.",
+        "Plan familiar": "Habrá magia, precampanadas, cotillón y música.",
+        "Marilauri": "Los horarios pueden ajustarse por seguridad u organización."
+      },
+      "fuentes": [
+        [
+          "Ajuntament d'Alcoi, agenda",
+          "2026-12-31",
+          "https://www.alcoi.org/ca/ayuntamiento/agenda.html?calDay=2&calMonth=11&calView=1&calYear=2026"
+        ],
+        [
+          "Cadena SER Radio Alcoy",
+          "2026-12-30",
+          "https://cadenaser.com/comunitat-valenciana/2026/12/30/alcoy-celebrara-el-festany-y-la-xx-sant-silvestre-con-actividades-para-toda-la-familia-y-una-fiesta-de-fin-de-ano-para-el-publico-mas-joven-radio-alcoy/"
+        ]
+      ]
+    },
+    {
+      "id": "san-silvestre-vallecana-hoy",
+      "tema": "Chumo",
+      "zona": "España",
+      "titulo": "La San Silvestre Vallecana cierra el calendario deportivo español de 2026",
+      "bajada": "La prueba madrileña reúne hoy a atletas internacionales y españoles y figura entre las competiciones relevantes del Consejo Superior de Deportes.",
+      "cuerpo": {
+        "Cita": "La LXII San Silvestre Vallecana se disputa el 31 de diciembre en Madrid.",
+        "Interés": "Jimmy Gressier debuta; compiten Marta García y Klara Lukan.",
+        "Contexto": "LaLiga vuelve el 2 de enero.",
+        "Chumo": "Es agenda deportiva, no un resultado; los tiempos deben comprobarse después."
+      },
+      "fuentes": [
+        [
+          "Consejo Superior de Deportes",
+          "2026-12-24",
+          "https://www.csd.gob.es/sites/default/files/media/files/2026-12/Calendario%20del%2021%20de%20diciembre%20al%203%20de%20enero%202027.pdf"
+        ],
+        [
+          "Agencia EFE/Infobae",
+          "2026-12-30",
+          "https://www.infobae.com/espana/agencias/2026/12/30/jueves-31-de-diciembre-de-2026/"
+        ]
+      ]
+    }
+  ],
+  "conflictos": [
+    [
+      "ucrania-tregua",
+      "Bélico",
+      "Europa",
+      "Tregua de Año Nuevo y canje de prisioneros",
+      "Rusia contra Ucrania",
+      null,
+      50.45,
+      30.52,
+      "Ucrania",
+      "2026-12-31",
+      "Tregua de 48 horas en vigor tras un canje de 350 prisioneros por bando.",
+      "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/"
+    ],
+    [
+      "iran-huties-arabia",
+      "Bélico y económico",
+      "Oriente Medio",
+      "Amenazas cruzadas y presión sobre rutas energéticas",
+      "Estados Unidos e Israel contra Irán; hutíes contra Arabia Saudí",
+      null,
+      24.7,
+      46.7,
+      "Oriente Medio y mar Rojo",
+      "2026-12-31",
+      "Las amenazas elevan el precio del petróleo; no hay confirmación de una nueva ofensiva estadounidense.",
+      "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+    ]
+  ],
+  "quiz": [
+    [
+      "¿Cuánto durará la tregua de Año Nuevo entre Rusia y Ucrania?",
+      [
+        "24 horas",
+        "48 horas",
+        "Una semana"
+      ],
+      1,
+      "Reuters informa de una pausa prevista de 48 horas."
+    ],
+    [
+      "¿Qué precio aproximado alcanzaron los futuros de mineral de hierro de Dalian?",
+      [
+        "602 yuanes por tonelada",
+        "88 dólares por tonelada",
+        "1.200 yuanes por tonelada"
+      ],
+      0,
+      "Gate News, con datos de Mysteel, sitúa el mínimo en 602 yuanes por tonelada."
+    ],
+    [
+      "¿Qué fenómeno destaca AEMET para el norte?",
+      [
+        "Temporal marítimo",
+        "Ola de calor",
+        "Calima generalizada"
+      ],
+      0,
+      "AEMET prevé temporal marítimo y olas de hasta 6–8 metros."
+    ]
+  ]
+}
