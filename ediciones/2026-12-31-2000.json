@@ -1,0 +1,128 @@
+{
+  "fecha": "2026-12-31",
+  "hora": "20:00",
+  "articulos": [
+    {
+      "id": "ucrania-tregua-violaciones-canjes",
+      "tema": "Internacional",
+      "zona": "Europa",
+      "titulo": "Rusia y Ucrania intercambian 700 prisioneros mientras se acusan de violar la tregua",
+      "bajada": "El canje eleva a 1.400 los liberados esta semana, pero Moscú denuncia cientos de incidentes y Kiev informa de un ataque con dron en Járkov.",
+      "cuerpo": {
+        "Lo nuevo": "Ambos países intercambiaron 350 militares cada uno este jueves, con mediación de Estados Unidos y Emiratos Árabes Unidos.",
+        "La tregua": "La pausa está prevista del 31 de diciembre al 2 de enero. Rusia afirma que Ucrania la ha violado 420 veces; Reuters no pudo verificar esa acusación y Kiev no la había respondido.",
+        "Coste humano": "Ucrania comunicó que un dron ruso mató al conductor de un vehículo civil en Járkov. Las partes siguen negando atacar deliberadamente a civiles.",
+        "Seguimiento": "Hay un acuerdo preliminar para otro canje de 500 personas el 7 de enero, pero la tregua sigue siendo frágil."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2026-12-31",
+          "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/"
+        ],
+        [
+          "Associated Press",
+          "2026-12-31",
+          "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140"
+        ]
+      ]
+    },
+    {
+      "id": "iran-listo-guerra-nuevos-ataques",
+      "tema": "Internacional",
+      "zona": "Oriente Medio",
+      "titulo": "Irán dice estar preparado para volver a la guerra mientras Trump sopesa nuevos ataques",
+      "bajada": "El ministro de Exteriores iraní eleva el tono tras una reunión de seguridad estadounidense; Reuters señala que Trump aún no ha decidido reanudar la ofensiva.",
+      "cuerpo": {
+        "Declaración": "Abbas Araqchi afirmó: «Estamos preparados para la guerra, más que nunca», y advirtió de que una nueva ofensiva amenazaría a toda la región.",
+        "Decisión pendiente": "Trump dijo que todavía no había tomado una decisión sobre nuevos ataques; sus asesores discutieron opciones en Mar-a-Lago.",
+        "Dimensión regional": "El conflicto se conecta con Hezbolá en Líbano, los hutíes en Yemen y el tráfico marítimo del estrecho de Ormuz.",
+        "Límite": "Reuters no pudo verificar la afirmación iraní de que nueve petroleros ardieron tras chocar con minas; el mando estadounidense ha rechazado alegaciones similares."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2026-12-31",
+          "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+        ]
+      ]
+    },
+    {
+      "id": "avalancha-cachemira-65-muertos",
+      "tema": "Naturaleza y planeta",
+      "zona": "Asia",
+      "titulo": "Una avalancha deja al menos 65 muertos en una aldea de la Cachemira india",
+      "bajada": "El pueblo de GG Sheikh llevaba una semana aislado por la nevada más intensa en décadas; las operaciones de rescate continúan con más personas desaparecidas.",
+      "cuerpo": {
+        "Balance": "El ministro indio Jitendra Singh informó de al menos 65 fallecidos. Las autoridades creen que la avalancha pudo producirse dos o tres días antes y solo se comunicó cuando los supervivientes recuperaron cobertura.",
+        "Rescate": "El Ejército, la policía y equipos de respuesta a desastres intentan llegar al valle de Gurez, pero el mal tiempo dificulta recuperar cuerpos y evacuar heridos.",
+        "Antecedentes": "La nieve ya había causado al menos 25 muertes en la región y dejó varios pueblos incomunicados durante una semana.",
+        "Bajo la lupa": "El balance es oficial y puede cambiar mientras continúe la búsqueda; AP y Reuters coinciden en la magnitud de la tragedia."
+      },
+      "fuentes": [
+        [
+          "Associated Press",
+          "2026-12-31",
+          "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140"
+        ],
+        [
+          "Reuters",
+          "2026-12-31",
+          "https://theprint.in/world/around-60-feared-killed-in-avalanche-in-indian-kashmir-official-says/3140939/"
+        ]
+      ]
+    }
+  ],
+  "conflictos": [
+    [
+      "ucrania-tregua",
+      "Bélico",
+      "Europa",
+      "Tregua frágil y canje de 1.400 prisioneros",
+      "Rusia contra Ucrania",
+      null,
+      50.45,
+      30.52,
+      "Ucrania",
+      "2026-12-31",
+      "Ambos bandos completaron un canje de 700 personas este jueves, pero intercambian acusaciones no verificadas de violaciones de la pausa.",
+      "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/"
+    ],
+    [
+      "iran-huties-arabia",
+      "Bélico y económico",
+      "Oriente Medio",
+      "Irán amenaza con responder mientras Washington estudia nuevas operaciones",
+      "Estados Unidos e Israel contra Irán; hutíes contra Arabia Saudí",
+      null,
+      32.4,
+      53.7,
+      "Irán y golfo Pérsico",
+      "2026-12-31",
+      "Teherán dice estar preparado para la guerra; Trump afirma que aún no ha decidido si reanudar ataques.",
+      "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+    ]
+  ],
+  "quiz": [
+    [
+      "¿Cuántos militares intercambió cada bando este jueves?",
+      [
+        "350",
+        "700",
+        "1.400"
+      ],
+      0,
+      "Reuters informa de 350 por bando, 700 en la jornada."
+    ],
+    [
+      "¿Cuál es el balance provisional de la avalancha en GG Sheikh?",
+      [
+        "25 muertos",
+        "65 muertos",
+        "100 muertos"
+      ],
+      1,
+      "Las autoridades indias comunicaron al menos 65 fallecidos."
+    ]
+  ]
+}
