@@ -1,0 +1,128 @@
+{
+  "fecha": "2027-01-01",
+  "hora": "20:00",
+  "articulos": [
+    {
+      "id": "ucrania-tregua-miles-incidentes",
+      "tema": "Internacional",
+      "zona": "Europa",
+      "titulo": "Rusia y Ucrania se acusan de miles de violaciones de la tregua, sin grandes ataques aéreos",
+      "bajada": "Ambos gobiernos dicen respetar el alto el fuego mientras intercambian balances no verificados; Ucrania informa de seis civiles muertos desde el inicio de la pausa.",
+      "cuerpo": {
+        "La actualización": "Reuters recoge acusaciones de 4.681 ataques con drones y 990 bombardeos por parte ucraniana, frente a 4.007 violaciones denunciadas por Rusia.",
+        "Lo que está comprobado": "No hay reportes de nuevos ataques aéreos de largo alcance, pero sí un ataque con dron contra equipos de reparación en Zaporiyia y cortes previos de energía.",
+        "Límite": "Las cifras proceden de los dos Estados beligerantes y Reuters no pudo verificarlas de forma independiente.",
+        "Seguimiento": "La pausa de Año Nuevo expira el viernes; el siguiente alto el fuego anunciado está previsto para la Navidad ortodoxa."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2027-01-01",
+          "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/"
+        ],
+        [
+          "Associated Press",
+          "2027-01-01",
+          "https://apnews.com/article/bd174b4676c52a669054ea42af13f14a"
+        ]
+      ]
+    },
+    {
+      "id": "iran-no-inminente-dialogo-regional",
+      "tema": "Internacional",
+      "zona": "Oriente Medio",
+      "titulo": "Trump dice que no hay ataques inminentes contra Irán y Teherán prepara una reunión regional",
+      "bajada": "Washington mantiene la presión, pero el presidente estadounidense descarta una acción inmediata; Irán prevé conversaciones el domingo con varios ministros de Exteriores.",
+      "cuerpo": {
+        "Giro diplomático": "Trump dijo que no había nada inminente contra Irán. El portavoz iraní anunció una reunión en Teherán con Qatar, Turquía, Arabia Saudí, Egipto y Pakistán.",
+        "Qué sigue abierto": "La declaración no equivale a un acuerdo: Trump mantiene que Irán se está comportando mal y sus asesores han estudiado opciones militares.",
+        "Repercusión": "El conflicto sigue afectando al estrecho de Ormuz, al tráfico energético y a los países del Golfo.",
+        "Mapa mundi": "Estados Unidos e Israel frente a Irán; Qatar y Omán aparecen como vías de desescalada, mientras los hutíes mantienen el frente yemení."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2027-01-01",
+          "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+        ],
+        [
+          "Associated Press",
+          "2027-01-01",
+          "https://apnews.com/article/3f0e95770678ea3bff06f2b4313c986d"
+        ]
+      ]
+    },
+    {
+      "id": "arabia-plan-financiacion-guerra",
+      "tema": "Economía y dinero",
+      "zona": "Oriente Medio",
+      "titulo": "Arabia Saudí prevé pedir 67.000 millones de dólares en 2027 mientras la guerra presiona su economía",
+      "bajada": "El plan cubre déficit y vencimientos mediante bonos, sukuk y préstamos; los ataques hutíes y la caída del petróleo complican la agenda de diversificación del reino.",
+      "cuerpo": {
+        "La cifra": "El Ministerio de Finanzas calcula necesidades de financiación de 253.000 millones de riales, unos 67.420 millones de dólares.",
+        "Para qué": "El dinero cubrirá un déficit presupuestario estimado de 191.000 millones de riales y 62.000 millones en deuda que vence en 2027.",
+        "Contexto": "Riad prevé que el PIB se contrajo un 2,1 % en 2026 por el menor bombeo de petróleo, aunque proyecta un crecimiento del 10,9 % en 2027.",
+        "Chumo · economía": "Los ataques de los hutíes y el encarecimiento de la seguridad afectan también a proyectos de la Visión 2030 y a calendarios deportivos y turísticos."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2027-01-01",
+          "https://www.reuters.com/world/middle-east/saudi-arabia-approves-67-billion-borrowing-plan-2027-economy-comes-under-2027-01-01/"
+        ]
+      ]
+    }
+  ],
+  "conflictos": [
+    [
+      "ucrania-tregua",
+      "Bélico",
+      "Europa",
+      "Acusaciones de miles de incidentes durante la tregua",
+      "Rusia contra Ucrania",
+      null,
+      50.45,
+      30.52,
+      "Ucrania",
+      "2027-01-01",
+      "Ambos bandos denuncian miles de violaciones no verificadas, aunque no hay reportes de grandes ataques aéreos durante la pausa.",
+      "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/"
+    ],
+    [
+      "iran-huties-arabia",
+      "Diplomático y económico",
+      "Oriente Medio",
+      "Teherán anuncia reunión regional mientras Washington descarta un ataque inmediato",
+      "Estados Unidos e Israel contra Irán; países del Golfo en diálogo",
+      "",
+      32.4,
+      53.7,
+      "Irán y golfo Pérsico",
+      "2027-01-01",
+      "Irán planea conversaciones regionales y Trump dice que no hay nada inminente, pero la guerra y la presión energética continúan.",
+      "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/"
+    ]
+  ],
+  "quiz": [
+    [
+      "¿Qué dijo Trump sobre nuevos ataques contra Irán?",
+      [
+        "Que eran inminentes",
+        "Que no había nada inminente",
+        "Que ya había terminado la guerra"
+      ],
+      1,
+      "Reuters recoge que Trump dijo que no había nada inminente."
+    ],
+    [
+      "¿Cuánto prevé Arabia Saudí en necesidades de financiación para 2027?",
+      [
+        "6.742 millones de dólares",
+        "67.420 millones de dólares",
+        "674.200 millones de dólares"
+      ],
+      1,
+      "El plan aprobado asciende a unos 67.420 millones de dólares."
+    ]
+  ]
+}
