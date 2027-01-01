@@ -1,0 +1,263 @@
+{
+  "fecha": "2027-01-01",
+  "hora": "08:00",
+  "articulos": [
+    {
+      "id": "ucrania-tregua-ano-nuevo-seguimiento",
+      "tema": "Internacional",
+      "zona": "Europa",
+      "titulo": "La tregua ruso-ucraniana llega a Año Nuevo sin ataques de largo alcance, pero con cortes eléctricos",
+      "bajada": "Moscú y Kyiv se acusan de incidentes; el mando europeo de EE. UU. habla de periodos de actividad en el frente y Ucrenergo informa de apagones en varias regiones.",
+      "cuerpo": {
+        "Seguimiento": "Reuters informa de que la pausa de 48 horas seguía vigente al comenzar el año y que no se habían registrado nuevos ataques de largo alcance.",
+        "Lo que se sabe": "El intercambio de 700 prisioneros del jueves elevó a 1.400 los liberados esta semana. Hay un acuerdo preliminar para otro canje el 7 de enero.",
+        "Coste cotidiano": "Kyiv, Poltava, Sumy y Járkov sufrieron cortes eléctricos, según la compañía Ukrenergo.",
+        "Límite": "Las acusaciones de violaciones en el frente proceden de las partes y no están verificadas de forma independiente."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2027-01-01",
+          "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/"
+        ],
+        [
+          "Associated Press",
+          "2027-01-01",
+          "https://apnews.com/article/bd174b4676c52a669054ea42af13f14a"
+        ]
+      ]
+    },
+    {
+      "id": "arancel-cobre-refinado-eeuu",
+      "tema": "Chumo",
+      "zona": "Mundo",
+      "titulo": "Estados Unidos aplica desde hoy un arancel del 15 % al cobre refinado importado",
+      "bajada": "La medida de Trump entra en vigor el 1 de enero y se duplicará en 2028; el cobre estadounidense llegó a subir un 19 % y aumenta la presión sobre la oferta fuera de EE. UU.",
+      "cuerpo": {
+        "La medida": "El arancel afecta a cátodos, barras, tochos y aleaciones sin trabajar; excluye mineral, concentrados y chatarra.",
+        "Mercado": "Reuters recoge subidas de hasta el 19 % en EE. UU. y del 9 % en Londres y Shanghái el jueves.",
+        "Quién puede notarlo": "El cobre es clave para redes eléctricas, automóviles y electrificación. El desvío de suministros hacia EE. UU. puede encarecer el metal en otros mercados.",
+        "Chumo": "Es un dato de metal industrial y política comercial, distinto del mineral de hierro: aquí la plaza y la unidad son cobre refinado importado, con arancel ad valorem del 15 %."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2026-12-31",
+          "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/"
+        ],
+        [
+          "Reuters",
+          "2026-12-31",
+          "https://www.reuters.com/world/us/what-do-trumps-new-copper-tariffs-cover-and-who-supplies-us-2026-12-31/"
+        ]
+      ]
+    },
+    {
+      "id": "huelga-repartidores-ano-nuevo",
+      "tema": "España",
+      "zona": "España",
+      "titulo": "Los repartidores vuelven a la huelga en Año Nuevo para reclamar mejores condiciones",
+      "bajada": "El paro comenzó a las 00:00 del 1 de enero y termina a las 09:00 del día 2; CCOO denuncia que la regularización no ha resuelto salarios y gastos laborales.",
+      "cuerpo": {
+        "La convocatoria": "La huelga afecta a repartidores de plataformas durante 33 horas, con el mismo formato que la movilización del 25 y 26 de diciembre.",
+        "Reivindicación": "El sindicato denuncia un convenio de mensajería caducado y salarios que pueden quedar por debajo del mínimo legal, además de gastos asumidos por los trabajadores.",
+        "Contexto": "La Ley Rider obligó a reconocer la laboralidad, pero las empresas han recurrido también a flotas subcontratadas.",
+        "Para el usuario": "Puede haber menos oferta o más demora en pedidos durante el periodo anunciado; la cobertura real depende de cada plataforma y ciudad."
+      },
+      "fuentes": [
+        [
+          "El País",
+          "2027-01-01",
+          "https://elpais.com/economia/2027-01-01/los-repartidores-a-domicilio-vuelven-a-la-huelga-en-ano-nuevo-para-reclamar-mejores-condiciones-laborales.html"
+        ],
+        [
+          "RTVE",
+          "2026-12-11",
+          "https://www.rtve.es/noticias/20261211/ccoo-huelga-delivery-riders-25-diciembre-1-enero/17352986.shtml"
+        ]
+      ]
+    },
+    {
+      "id": "jubilacion-edad-legal-67-2027",
+      "tema": "Economía y dinero",
+      "zona": "España",
+      "titulo": "España culmina en 2027 el aumento gradual de la edad legal de jubilación",
+      "bajada": "Desde hoy se aplica el último tramo de la reforma: 65 años con 38 años y seis meses cotizados o 67 años con menos cotización, según la Seguridad Social y la ley vigente.",
+      "cuerpo": {
+        "Regla": "A partir de 2027, quien acredite 38 años y seis meses o más podrá jubilarse a los 65; con menos cotización, la edad ordinaria será 67.",
+        "Antecedentes": "El cambio se desplegó de forma gradual desde 2013 y no significa que todas las personas deban esperar a los 67: importan edad y cotizaciones.",
+        "Fuente jurídica": "El cuadro está en el artículo 205 de la Ley General de la Seguridad Social y en la guía laboral del Ministerio.",
+        "Límite": "Existen modalidades anticipadas y supuestos especiales con requisitos propios; no es asesoramiento individual."
+      },
+      "fuentes": [
+        [
+          "BOE, Ley General de la Seguridad Social",
+          "2023-12-20",
+          "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724&p=20231220&tn=1"
+        ],
+        [
+          "Seguridad Social, FAQ",
+          "2027-01-01",
+          "https://www.seg-social.es/wps/portal/wss/internet/FAQ?changeLanguage=es"
+        ]
+      ]
+    },
+    {
+      "id": "alcoy-tirisiti-ano-nuevo",
+      "tema": "Marilauri",
+      "zona": "Alcoy",
+      "titulo": "Alcoy mantiene hoy funciones del Betlem de Tirisiti y la provincia estrena tradiciones de Año Nuevo",
+      "bajada": "El teatro Principal programa cuatro pases del retablo alcoyano; en Xàbia se celebra el baño solidario del Arenal a las 13:00.",
+      "cuerpo": {
+        "Alcoy": "El Betlem de Tirisiti ofrece funciones a las 17:00, 17:45, 18:30 y 19:15 en el Teatro Principal, según la agenda provincial consultada.",
+        "Xàbia": "La playa del Arenal acoge el tradicional baño solidario de Año Nuevo a las 13:00.",
+        "Marilauri": "Son planes culturales y festivos anunciados para el 1 de enero, no una recomendación sanitaria sobre bañarse en agua fría.",
+        "Comprobación": "Conviene confirmar disponibilidad de entradas y cambios de última hora con la organización."
+      },
+      "fuentes": [
+        [
+          "Comunitat Valenciana, agenda de Alicante",
+          "2026-12-31",
+          "https://cbnoticias.com/art/25911/los-mejores-planes-para-celebrar-la-nochevieja-y-el-ano-nuevo-en-la-provincia-de-alicante"
+        ],
+        [
+          "Ajuntament d'Alcoi",
+          "2027-01-01",
+          "https://www.alcoi.org/es/portal/index.html"
+        ]
+      ]
+    },
+    {
+      "id": "madrid-nochevieja-600000",
+      "tema": "España",
+      "zona": "Madrid",
+      "titulo": "Madrid recibe el Año Nuevo con 600.000 asistentes previstos en cinco macrofiestas",
+      "bajada": "El Ayuntamiento autorizó celebraciones con aforo controlado en varios municipios y La Cubierta de Leganés acoge una fiesta de 11 horas el día 1.",
+      "cuerpo": {
+        "Magnitud": "El País estima 600.000 asistentes y 37,2 millones de euros de ingresos asociados a la Nochevieja madrileña.",
+        "Seguridad": "Se autorizaron celebraciones de hasta mil personas en polideportivos de Ajalvir, Griñón, Cobeña, Guadalix y San Agustín.",
+        "Contexto": "La cifra es una previsión de actividad y gasto, no un recuento final de asistentes.",
+        "España": "El dato ilustra la concentración de ocio y movilidad de la primera noche del año en la Comunidad de Madrid."
+      },
+      "fuentes": [
+        [
+          "El País",
+          "2026-12-31",
+          "https://elpais.com/ultimas-noticias/?_menu_ham=true"
+        ]
+      ]
+    },
+    {
+      "id": "cachemira-avalancha-rescate",
+      "tema": "Naturaleza y planeta",
+      "zona": "Asia",
+      "titulo": "El rescate continúa en Cachemira tras la avalancha que dejó al menos 65 muertos",
+      "bajada": "La aldea de GG Sheikh llevaba una semana aislada por una nevada excepcional; las autoridades advierten de más desaparecidos y dificultades para recuperar cuerpos.",
+      "cuerpo": {
+        "Balance": "El Ministerio indio comunicó al menos 65 fallecidos y varios desaparecidos en el valle de Gurez.",
+        "Rescate": "Ejército, policía y equipos de emergencia trabajan con carreteras cortadas y meteorología adversa.",
+        "Antecedentes": "Reuters sitúa la nevada entre las más intensas en décadas y recuerda que ya había al menos 25 muertes por incidentes relacionados.",
+        "Bajo la lupa": "El balance es provisional; AP y Reuters coinciden en la tragedia, pero la cifra puede aumentar cuando se acceda a la aldea."
+      },
+      "fuentes": [
+        [
+          "Associated Press",
+          "2026-12-31",
+          "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140"
+        ],
+        [
+          "Reuters",
+          "2026-12-31",
+          "https://theprint.in/world/around-60-feared-killed-in-avalanche-in-indian-kashmir-official-says/3140939/"
+        ]
+      ]
+    },
+    {
+      "id": "pitipai-seguridad-modelos-ano-nuevo",
+      "tema": "PitipAI",
+      "zona": "Mundo",
+      "titulo": "El arranque de 2027 deja una prioridad clara para la IA: proteger el código de los modelos",
+      "bajada": "El robo de código de Gemini y los intentos contra Anthropic ya publicados siguen siendo la novedad con mayor impacto práctico; no hay un lanzamiento nuevo de OpenAI o Gemini verificado esta mañana.",
+      "cuerpo": {
+        "Qué cambia": "Las empresas de IA están tratando el código de modelos avanzados como un objetivo de espionaje industrial, con controles de credenciales y entornos aislados.",
+        "Qué no cambia": "No hay pruebas públicas de que los pesos de Gemini o los datos de clientes hayan sido comprometidos.",
+        "PitipAI": "La pieza resume un hecho ya confirmado y evita presentar como novedad anuncios no verificados del 1 de enero.",
+        "Seguimiento": "Habrá que esperar a los informes técnicos de Google y Anthropic para saber qué código fue extraído y qué medidas adoptan."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2026-12-30",
+          "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-2026-12-30/"
+        ],
+        [
+          "Google Security Blog",
+          "2026-12-29",
+          "https://blog.google/technology/safety-security/"
+        ]
+      ]
+    }
+  ],
+  "conflictos": [
+    [
+      "ucrania-tregua",
+      "Bélico",
+      "Europa",
+      "Tregua de Año Nuevo y cortes eléctricos",
+      "Rusia contra Ucrania",
+      null,
+      50.45,
+      30.52,
+      "Ucrania",
+      "2027-01-01",
+      "La pausa seguía vigente sin ataques de largo alcance comunicados, aunque hubo acusaciones de incidentes y cortes en varias regiones.",
+      "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/"
+    ],
+    [
+      "arancel-cobre-eeuu",
+      "Económico",
+      "América del Norte",
+      "Arancel estadounidense al cobre refinado",
+      "Estados Unidos contra importadores de cobre refinado",
+      null,
+      38.9,
+      -77,
+      "Estados Unidos",
+      "2027-01-01",
+      "Entra en vigor un arancel del 15 %; el impacto puede redistribuir suministros y elevar precios fuera de EE. UU.",
+      "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/"
+    ]
+  ],
+  "quiz": [
+    [
+      "¿Qué arancel aplica Estados Unidos desde el 1 de enero al cobre refinado?",
+      [
+        "5 %",
+        "15 %",
+        "30 %"
+      ],
+      1,
+      "La proclamación fija un 15 % desde 2027 y 30 % desde 2028."
+    ],
+    [
+      "¿A qué hora está previsto el baño solidario de Xàbia?",
+      [
+        "11:00",
+        "13:00",
+        "19:15"
+      ],
+      1,
+      "La agenda provincial sitúa el baño del Arenal a las 13:00."
+    ],
+    [
+      "¿Qué edad ordinaria se aplica con menos de 38 años y seis meses cotizados desde 2027?",
+      [
+        "65 años",
+        "66 años",
+        "67 años"
+      ],
+      2,
+      "La regla general pasa a 67 años en ese supuesto."
+    ]
+  ]
+}
