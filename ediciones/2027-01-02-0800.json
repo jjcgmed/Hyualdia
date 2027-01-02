@@ -1,0 +1,252 @@
+{
+  "fecha": "2027-01-02",
+  "hora": "08:00",
+  "articulos": [
+    {
+      "id": "iran-escalada-ataques-eeuu-israel",
+      "tema": "Internacional",
+      "zona": "Oriente Medio",
+      "titulo": "EE. UU. e Israel lanzan nuevos ataques contra Irán y elevan el riesgo de una guerra regional",
+      "bajada": "Washington y Jerusalén atacan objetivos iraníes mientras Teherán promete represalias; es la mayor escalada desde el inicio del conflicto.",
+      "cuerpo": {
+        "Qué ha pasado": "Reuters informa de nuevos ataques estadounidenses e israelíes contra Irán, incluidos objetivos militares y nucleares; Netanyahu advierte de que la operación puede prolongarse.",
+        "Respuesta iraní": "Teherán promete responder y la Guardia Revolucionaria asegura haber golpeado objetivos israelíes y estadounidenses; esas afirmaciones no están verificadas independientemente.",
+        "Riesgo regional": "Trump amenaza con atacar infraestructuras energéticas de países vecinos si Irán golpea sus instalaciones, aumentando la presión sobre el tráfico y la energía del Golfo.",
+        "Mapa mundi": "Estados Unidos e Israel frente a Irán; el Golfo y sus vecinos quedan expuestos a represalias y a interrupciones energéticas."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2027-01-02",
+          "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+        ],
+        [
+          "Associated Press",
+          "2027-01-02",
+          "https://www.lmtonline.com/news/world/article/medios-estatales-iran-es-reportan-explosiones-en-22606120.php"
+        ]
+      ]
+    },
+    {
+      "id": "ucrania-tregua-expira-incidentes",
+      "tema": "Internacional",
+      "zona": "Europa",
+      "titulo": "La tregua de Año Nuevo entre Rusia y Ucrania expira con acusaciones cruzadas",
+      "bajada": "Ambos bandos denuncian miles de violaciones; no hubo grandes ataques de largo alcance durante la pausa, según el mando europeo de EE. UU.",
+      "cuerpo": {
+        "Balance": "Reuters recoge acusaciones de miles de ataques con drones y bombardeos por cada parte antes de que terminara la pausa de 48 horas.",
+        "Comprobado": "El mando europeo estadounidense confirmó actividad en la línea de contacto, pero ningún ataque importante de largo alcance durante la tregua.",
+        "Víctimas": "Ucrania afirma que seis civiles murieron y quince resultaron heridos; Reuters no pudo verificar independientemente las cifras.",
+        "Siguiente ventana": "Hay otro alto el fuego anunciado para la Navidad ortodoxa, del 6 al 8 de enero."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2027-01-01",
+          "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/"
+        ],
+        [
+          "Associated Press",
+          "2027-01-01",
+          "https://apnews.com/article/fb1f9355495cc735fd996a8810320e53a"
+        ]
+      ]
+    },
+    {
+      "id": "eeuu-limita-chips-ia-china",
+      "tema": "PitipAI",
+      "zona": "Mundo",
+      "titulo": "EE. UU. endurece el acceso de China a chips avanzados de inteligencia artificial",
+      "bajada": "Trump deja entrar en vigor una ley que refuerza los controles de exportación; el pulso afecta a Nvidia, AMD, Broadcom y ASML.",
+      "cuerpo": {
+        "La medida": "Una ley que restringe el acceso chino a chips avanzados de IA entra en vigor sin la firma del presidente, según Reuters.",
+        "Por qué importa": "El control amplía la separación tecnológica entre Washington y Pekín y puede reabrir tensiones comerciales.",
+        "Empresas afectadas": "El mercado vigila a Nvidia, AMD, Broadcom y ASML por el impacto sobre ventas, licencias y cadenas de suministro.",
+        "PitipAI": "El episodio muestra que la carrera de modelos depende también de hardware, permisos de exportación y geopolítica."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2027-01-02",
+          "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/"
+        ]
+      ]
+    },
+    {
+      "id": "aemet-borrasca-eric-avisos",
+      "tema": "España",
+      "zona": "España",
+      "titulo": "La borrasca Eric deja avisos por lluvia, viento y nieve en buena parte de España",
+      "bajada": "AEMET prevé inestabilidad generalizada este sábado y rachas de hasta 90 km/h en el litoral norte de Alicante, además de nevadas en cordilleras.",
+      "cuerpo": {
+        "Previsión": "El frente asociado a Eric dejará lluvias generalizadas, más intensas en Galicia, Cantábrico y Sistema Central.",
+        "Avisos": "AEMET mantiene avisos por 80 mm de lluvia en interiores de A Coruña y Pontevedra y por rachas de 90 km/h en el litoral norte de Alicante.",
+        "Nieve y mar": "La cota bajará a 800-1.200 metros en la Cantábrica y Pirineos; en el norte se esperan olas de 6-7 metros.",
+        "Consejo": "Consulta los avisos locales antes de desplazarte y extrema la precaución en costa, montaña y carreteras."
+      },
+      "fuentes": [
+        [
+          "AEMET",
+          "2027-01-02",
+          "https://www.aemet.es/es/eltiempo/prediccion/espana?w=30"
+        ],
+        [
+          "AEMET",
+          "2027-01-02",
+          "https://www.aemet.es/es/eltiempo/prediccion/avisos/"
+        ]
+      ]
+    },
+    {
+      "id": "alcoy-pastoretes-domingo",
+      "tema": "Marilauri noticias de Alcoy y alrededores",
+      "zona": "Alcoy",
+      "titulo": "Les Pastoretes recorren Alcoy este domingo antes del Bando Real y la Cabalgata",
+      "bajada": "El desfile infantil comienza a las 12:00 y obliga a restringir el tráfico del centro entre las 10:00 y las 14:30.",
+      "cuerpo": {
+        "Cita": "El Ayuntamiento sitúa la salida de Les Pastoretes el domingo 3 de enero a las 12:00, desde la Font Redona, con recorrido hacia la plaza de España.",
+        "Tradición": "La celebración infantil, con carros, danzas y música, se remonta a 1889 y abre la trilogía navideña alcoyana.",
+        "Movilidad": "Habrá restricciones en Sant Vicent, el Partidor, Sant Nicolau y la plaza de España, además de desvíos de transporte urbano.",
+        "Agenda": "El Bando Real será el lunes 4 y la Cabalgata de los Reyes el martes 5 de enero."
+      },
+      "fuentes": [
+        [
+          "Ayuntamiento de Alcoy",
+          "2026-12-30",
+          "https://www.alcoi.org/es/portal/noticias2026/noticia_0566.html"
+        ],
+        [
+          "Ayuntamiento de Alcoy",
+          "2027-01-02",
+          "https://www.alcoi.org/es/ayuntamiento/agenda.html?calDay=31&calMonth=0&calView=1&calYear=2027"
+        ]
+      ]
+    },
+    {
+      "id": "chumo-laliga-derbis-2-enero",
+      "tema": "Chumo",
+      "zona": "España",
+      "titulo": "LaLiga retoma el calendario con tres derbis y un Barcelona–Espanyol",
+      "bajada": "Rayo–Atlético, Levante–Valencia y Espanyol–Barcelona concentran la jornada del sábado; es agenda, no resultados.",
+      "cuerpo": {
+        "Partidos": "El programa incluye Rayo Vallecano–Atlético de Madrid, Levante–Valencia y Espanyol–Barcelona, además de Real Sociedad–Osasuna.",
+        "Contexto": "Son duelos con impacto en la lucha europea, la permanencia y la rivalidad territorial, pero sus resultados aún no deben anticiparse.",
+        "Otros deportes": "La agenda también reúne partidos de baloncesto ACB y Euroliga.",
+        "Chumo": "Sección de seguimiento: volveremos con resultados verificados tras la disputa de los encuentros."
+      },
+      "fuentes": [
+        [
+          "Infobae",
+          "2027-01-01",
+          "https://www.infobae.com/espana/agencias/2027/01/01/sabado-2-de-enero-de-2027/?outputType=amp-type"
+        ],
+        [
+          "AS",
+          "2027-01-02",
+          "https://as.com/resultados/?date=02-01-2027"
+        ]
+      ]
+    },
+    {
+      "id": "iran-chips-energia-mercados",
+      "tema": "Economía y dinero",
+      "zona": "Mundo",
+      "titulo": "La escalada con Irán y los controles de chips vuelven a poner la energía y la tecnología en el centro",
+      "bajada": "Dos decisiones geopolíticas de la jornada elevan la incertidumbre sobre petróleo, transporte y cadenas de suministro digitales.",
+      "cuerpo": {
+        "Energía": "Los ataques y las amenazas sobre infraestructuras del Golfo pueden encarecer el crudo y el seguro marítimo, aunque el efecto final dependerá de la duración y el alcance.",
+        "Tecnología": "Las restricciones a chips avanzados refuerzan la fragmentación de la cadena de IA entre Estados Unidos y China.",
+        "Límite": "Se trata de riesgos plausibles, no de una predicción de precios: la respuesta de los mercados debe comprobarse con cotizaciones oficiales.",
+        "Chumo · mercado del hierro": "No hay en las fuentes consultadas un movimiento nuevo y verificable del mercado del hierro que justifique una pieza independiente esta mañana."
+      },
+      "fuentes": [
+        [
+          "Reuters",
+          "2027-01-02",
+          "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+        ],
+        [
+          "Reuters",
+          "2027-01-02",
+          "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/"
+        ]
+      ]
+    }
+  ],
+  "conflictos": [
+    [
+      "iran-guerra-regional",
+      "Bélico y diplomático",
+      "Oriente Medio",
+      "Nuevos ataques estadounidenses e israelíes contra Irán",
+      "Estados Unidos e Israel contra Irán",
+      "",
+      32.4,
+      53.7,
+      "Irán y Golfo Pérsico",
+      "2027-01-02",
+      "Nueva escalada; las amenazas de represalia y contra infraestructuras energéticas regionales no están plenamente verificadas en el terreno.",
+      "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+    ],
+    [
+      "ucrania-tregua",
+      "Bélico",
+      "Europa",
+      "Fin de la tregua de Año Nuevo con acusaciones de violaciones",
+      "Rusia contra Ucrania",
+      "",
+      50.45,
+      30.52,
+      "Ucrania",
+      "2027-01-01",
+      "Ambos bandos denuncian miles de incidentes; el mando europeo de EE. UU. no registró grandes ataques de largo alcance durante la pausa.",
+      "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/"
+    ],
+    [
+      "chips-eeuu-china",
+      "Económico y diplomático",
+      "Asia-Pacífico",
+      "Nuevos controles estadounidenses a chips avanzados de IA",
+      "Estados Unidos frente a China",
+      "",
+      39.9,
+      116.4,
+      "China",
+      "2027-01-02",
+      "La ley endurece el acceso chino a semiconductores avanzados y puede reabrir tensiones comerciales.",
+      "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/"
+    ]
+  ],
+  "quiz": [
+    [
+      "¿Qué ocurrió con la tregua de Año Nuevo entre Rusia y Ucrania?",
+      [
+        "Se prorrogó un mes",
+        "Expiró tras 48 horas",
+        "Se convirtió en un tratado de paz"
+      ],
+      1,
+      "Reuters informa de que la pausa expiró tras 48 horas."
+    ],
+    [
+      "¿Qué fenómeno meteorológico afecta este sábado a España?",
+      [
+        "La borrasca Eric",
+        "Un anticiclón sahariano",
+        "Una ola de calor"
+      ],
+      0,
+      "AEMET vincula la inestabilidad al frente de la borrasca Eric."
+    ],
+    [
+      "¿Qué acto alcoyano se celebra el domingo 3 de enero?",
+      [
+        "Les Pastoretes",
+        "La Cabalgata",
+        "El Bando Real"
+      ],
+      0,
+      "El Ayuntamiento de Alcoy programa Les Pastoretes a las 12:00."
+    ]
+  ]
+}
